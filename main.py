@@ -438,7 +438,8 @@ def build_article_page(cfg, base, post, disclosure, rules, max_links):
         "datePublished": post["date"], "inLanguage": cfg["site"].get("language", "pt-PT"),
         "isBasedOn": post["source_url"],
     }, ensure_ascii=False)
-    head = f'<script type="application/ld+json">{ld.replace("</", "<\\/")}</script>'
+    safe_ld = ld.replace("</", "<\\/")
+    head = f'<script type="application/ld+json">{safe_ld}</script>'
     return page_html(cfg, base, post["title"], post["excerpt"], inner, canonical, "../", head,
                      og_type="article"), n
 
