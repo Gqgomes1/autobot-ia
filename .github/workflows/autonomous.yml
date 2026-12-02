@@ -1,0 +1,72 @@
+name: autonomous
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: autobot
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+
+      - name: Instalar dependências
+        run: pip install -r requirements.txt
+
+      - name: Correr o bot
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          XAI_API_KEY: ${{ secrets.XAI_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          AMAZON_TAG: ${{ secrets.AMAZON_TAG }}
+          AFF_NOTION_URL: ${{ secrets.AFF_NOTION_URL }}
+          AFF_CANVA_URL: ${{ secrets.AFF_CANVA_URL }}
+          AFF_ELEVENLABS_URL: ${{ secrets.AFF_ELEVENLABS_URL }}
+          AFF_JASPER_URL: ${{ secrets.AFF_JASPER_URL }}
+          AFF_GRAMMARLY_URL: ${{ secrets.AFF_GRAMMARLY_URL }}
+          AFF_HOSTINGER_URL: ${{ secrets.AFF_HOSTINGER_URL }}
+          AFF_ZAPIER_URL: ${{ secrets.AFF_ZAPIER_URL }}
+          XAI_MODEL: ${{ vars.XAI_MODEL }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          GROQ_MODEL: ${{ vars.GROQ_MODEL }}
+          LLM_ORDER: ${{ vars.LLM_ORDER }}
+          SITE_URL: ${{ vars.SITE_URL }}
+        run: python main.py
+
+      - name: Commit e push (só se houver alterações)
+        run: |
+          git config user.name "autobot[bot]"
+          git config user.email "autobot@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Sem alterações."
+          else
+            git commit -m "autobot: atualização $(date -u +'%Y-%m-%d %H:%M') UTC"
+            git pull --rebase --autostash origin "${GITHUB_REF_NAME}" || true
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
+
+      - name: Pedir build do GitHub Pages (opcional)
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${GITHUB_REPOSITORY}/pages/builds" --silent

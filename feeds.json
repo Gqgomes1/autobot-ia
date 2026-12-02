@@ -1,0 +1,57 @@
+{
+  "niche": "Inteligência Artificial e ferramentas SaaS de IA",
+  "audience": "profissionais, freelancers e pequenas empresas de língua portuguesa interessados em IA e produtividade",
+  "site": {
+    "title": "Radar IA",
+    "description": "Curadoria diária de notícias e ferramentas de Inteligência Artificial, em português.",
+    "base_url": "",
+    "language": "pt-PT"
+  },
+  "max_posts_per_run": 1,
+  "max_age_days": 10,
+  "max_links_per_post": 3,
+  "max_posts_kept": 500,
+  "include_keywords": [],
+  "exclude_keywords": [
+    "sponsored",
+    "giveaway",
+    "webinar",
+    "scandal",
+    "affair",
+    "arrested",
+    "lawsuit",
+    "murder",
+    "suicide",
+    "rape"
+  ],
+  "feeds": [
+    {
+      "name": "TechCrunch AI",
+      "url": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "name": "The Verge AI",
+      "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+    },
+    {
+      "name": "AI News",
+      "url": "https://www.artificialintelligence-news.com/feed/"
+    },
+    {
+      "name": "MarkTechPost",
+      "url": "https://www.marktechpost.com/feed/"
+    },
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/feed.xml"
+    },
+    {
+      "name": "Google AI Blog",
+      "url": "https://blog.google/technology/ai/rss/"
+    },
+    {
+      "name": "OpenAI News",
+      "url": "https://openai.com/news/rss.xml"
+    }
+  ]
+}

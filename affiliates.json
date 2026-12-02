@@ -1,0 +1,19 @@
+{
+  "_ajuda": "Cada regra liga palavras-chave a um link. 'amazon_search' usa a variavel AMAZON_TAG (ignorada se vazia). 'url_env' le o link de afiliado de uma variavel/secret (ignorada se vazia). 'url' e um link fixo. Edita livremente: o bot nunca inventa links.",
+  "disclosure": "Alguns links desta página são de afiliado: se comprares através deles, podemos receber uma comissão, sem custo adicional para ti. Como Associado da Amazon, ganhamos com compras elegíveis.",
+  "amazon_domain": "amazon.es",
+  "rules": [
+    {"type": "amazon_search", "keywords": ["placa gráfica", "GPU", "GPUs"], "query": "placa gráfica nvidia"},
+    {"type": "amazon_search", "keywords": ["portátil", "portáteis", "laptop"], "query": "portátil para inteligência artificial"},
+    {"type": "amazon_search", "keywords": ["Raspberry Pi"], "query": "Raspberry Pi 5"},
+    {"type": "amazon_search", "keywords": ["livros sobre IA", "livro sobre inteligência artificial"], "query": "livros inteligência artificial"},
+    {"type": "amazon_search", "keywords": ["auscultadores", "microfone"], "query": "microfone USB podcast"},
+    {"type": "url_env", "keywords": ["Notion"], "url_env": "AFF_NOTION_URL"},
+    {"type": "url_env", "keywords": ["Canva"], "url_env": "AFF_CANVA_URL"},
+    {"type": "url_env", "keywords": ["ElevenLabs"], "url_env": "AFF_ELEVENLABS_URL"},
+    {"type": "url_env", "keywords": ["Jasper"], "url_env": "AFF_JASPER_URL"},
+    {"type": "url_env", "keywords": ["Grammarly"], "url_env": "AFF_GRAMMARLY_URL"},
+    {"type": "url_env", "keywords": ["Hostinger"], "url_env": "AFF_HOSTINGER_URL"},
+    {"type": "url_env", "keywords": ["Zapier"], "url_env": "AFF_ZAPIER_URL"}
+  ]
+}
