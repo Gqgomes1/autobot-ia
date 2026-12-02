@@ -1,5 +1,32 @@
 {
-  "posts": [],
-  "published": {},
-  "titles": []
+  "last_run_date": "2026-12-02",
+  "posts": [
+    {
+      "date": "2026-12-02T20:12:46+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "A OpenAI divulgou novas conclusões sobre a forma como as empresas utilizam modelos de raciocínio avançados. A investigação analisa o crescimento desta procura no ambiente empresarial e de que maneira a utilização varia…",
+      "orig_title": "The demand for frontier intelligence",
+      "slug": "2026-12-02-como-as-empresas-estao-a-adotar-modelos-de-raciocinio-avanca-b29cd0",
+      "source_name": "OpenAI News",
+      "source_url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "tags": [
+        "Inteligência Artificial",
+        "Produtividade",
+        "OpenAI",
+        "Empresas",
+        "Futuro do Trabalho"
+      ],
+      "title": "Como as empresas estão a adotar modelos de raciocínio avançados"
+    }
+  ],
+  "published": {
+    "b29cd02dde08de01": {
+      "date": "2026-12-02T20:12:46+00:00",
+      "title": "The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
+    }
+  },
+  "titles": [
+    "34c10bdb1cef6579"
+  ]
 }
