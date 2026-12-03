@@ -271,7 +271,7 @@ def build_rules(aff):
     """Resolve as regras de afiliado válidas -> lista (regex, url, keyword)."""
     rules = []
     domain = aff.get("amazon_domain", "amazon.es")
-    tag = env("AMAZON_TAG")
+    tag = env("AMAZON_TAG") or aff.get("amazon_tag", "iaemfoco-21")
     for r in aff.get("rules", []):
         url = None
         if r.get("type") == "amazon_search" and tag:
