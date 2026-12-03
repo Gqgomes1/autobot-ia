@@ -45,6 +45,10 @@ jobs:
           AFF_GRAMMARLY_URL: ${{ secrets.AFF_GRAMMARLY_URL }}
           AFF_HOSTINGER_URL: ${{ secrets.AFF_HOSTINGER_URL }}
           AFF_ZAPIER_URL: ${{ secrets.AFF_ZAPIER_URL }}
+          AFF_MURF_URL: ${{ secrets.AFF_MURF_URL }}
+          AFF_SYNTHESIA_URL: ${{ secrets.AFF_SYNTHESIA_URL }}
+          AFF_DESCRIPT_URL: ${{ secrets.AFF_DESCRIPT_URL }}
+          AFF_WRITESONIC_URL: ${{ secrets.AFF_WRITESONIC_URL }}
           XAI_MODEL: ${{ vars.XAI_MODEL }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           GROQ_MODEL: ${{ vars.GROQ_MODEL }}
