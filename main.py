@@ -477,6 +477,28 @@ footer{color:var(--muted);font-size:.85rem}
 """
 
 
+
+def unpack_brand_assets(root):
+    """Extrai imagens, fontes e favicon empacotados em base64 (o push do conector não aceita binários)."""
+    import base64, io, tarfile
+    docs = root / "docs"
+    packs = [
+        (CONFIG_DIR / "brand" / "web-assets.tar.gz.b64", docs),
+        (CONFIG_DIR / "brand" / "fontes.tar.gz.b64", CONFIG_DIR / "brand" / "fontes"),
+    ]
+    for archive, dest in packs:
+        if not archive.exists():
+            continue
+        dest.mkdir(parents=True, exist_ok=True)
+        try:
+            data = base64.b64decode(archive.read_text().encode("ascii"))
+            with tarfile.open(fileobj=io.BytesIO(data), mode="r:gz") as tar:
+                tar.extractall(dest)
+            log(f"[marca] extraído {archive.name} → {dest}")
+        except Exception as exc:  # noqa: BLE001
+            log(f"[marca] falhou a extração de {archive.name}: {type(exc).__name__}: {exc}")
+
+
 def default_og(base):
     return f"{base}/og_image_1200x630.png" if base else ""
 
@@ -717,6 +739,7 @@ def refresh_existing_posts(docs, cfg, base):
 
 def write_site(root, cfg, base, posts, disclosure):
     docs = root / "docs"
+    unpack_brand_assets(root)
     write_text(docs / "style.css", CSS)
     write_text(docs / ".nojekyll", "")
     write_text(docs / "index.html", build_index(cfg, base, posts, disclosure))
