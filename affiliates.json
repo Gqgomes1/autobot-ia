@@ -63,7 +63,8 @@
       "keywords": [
         "ElevenLabs"
       ],
-      "url_env": "AFF_ELEVENLABS_URL"
+      "url_env": "AFF_ELEVENLABS_URL",
+      "url": "https://try.elevenlabs.io/rat6n73reun8"
     },
     {
       "type": "url_env",
@@ -117,7 +118,8 @@
         "agentes de voz"
       ],
       "pitch": "Plataforma de voz com IA: converte texto em voz realista, em vários idiomas, e permite clonar vozes.",
-      "cta": "Experimentar o ElevenLabs"
+      "cta": "Experimentar o ElevenLabs",
+      "url": "https://try.elevenlabs.io/rat6n73reun8"
     },
     {
       "name": "Murf AI",
