@@ -2,6 +2,23 @@
   "last_run_date": "2026-12-03",
   "posts": [
     {
+      "date": "2026-12-03T22:23:32+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "As startups de programação apoiadas pela inteligência artificial estão a apostar na publicidade para impulsionar o crescimento dos utilizadores. Plataformas como a Replit e a Emergent começaram a integrar ferramentas de…",
+      "orig_title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "slug": "2026-12-03-plataformas-de-programacao-por-ia-integram-anuncios-adf2b8",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "tags": [
+        "Inteligência Artificial",
+        "Programação",
+        "Marketing",
+        "Startups",
+        "Produtividade"
+      ],
+      "title": "Plataformas de programação por IA integram anúncios"
+    },
+    {
       "date": "2026-12-03T19:37:59+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
       "excerpt": "A Google lançou o Pillowfort, uma ferramenta experimental baseada nos modelos Gemini 4 que permite criar e publicar jogos 2D e 3D com a ajuda de inteligência artificial. Estúdios criativos como a Ustwo, responsável pelo…",
@@ -53,6 +70,11 @@
     }
   ],
   "published": {
+    "adf2b8351cf17f13": {
+      "date": "2026-12-03T22:23:32+00:00",
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"
+    },
     "b29cd02dde08de01": {
       "date": "2026-12-02T20:12:46+00:00",
       "title": "The demand for frontier intelligence",
@@ -72,6 +94,7 @@
   "titles": [
     "34c10bdb1cef6579",
     "8ab1058277e372ef",
-    "9b80a5ffdfc65777"
+    "9b80a5ffdfc65777",
+    "30994d6e03258ed7"
   ]
 }
