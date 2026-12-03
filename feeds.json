@@ -2,10 +2,12 @@
   "niche": "Inteligência Artificial e ferramentas SaaS de IA",
   "audience": "profissionais, freelancers e pequenas empresas de língua portuguesa interessados em IA e produtividade",
   "site": {
-    "title": "Radar IA",
-    "description": "Curadoria diária de notícias e ferramentas de Inteligência Artificial, em português.",
-    "base_url": "",
-    "language": "pt-PT"
+    "title": "IA em Foco",
+    "description": "Notícias de Inteligência Artificial em português de Portugal, todos os dias: novidades, ferramentas e o que muda para ti.",
+    "base_url": "https://gqgomes1.github.io/autobot-ia",
+    "language": "pt-PT",
+    "telegram_url": "https://t.me/iaemfoco_pt",
+    "telegram_handle": "@iaemfoco_pt"
   },
   "max_posts_per_run": 1,
   "max_age_days": 10,
