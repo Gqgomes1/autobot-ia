@@ -311,7 +311,7 @@ def build_rules(aff):
         if r.get("type") == "amazon_search" and tag:
             url = f"https://www.{domain}/s?k={quote_plus(r['query'])}&tag={quote_plus(tag)}"
         elif r.get("type") == "url_env":
-            url = env(r.get("url_env", ""))
+            url = env(r.get("url_env", "")) or r.get("url")
         elif r.get("type") == "url":
             url = r.get("url")
         if not url or not url.lower().startswith(("http://", "https://")):
@@ -325,7 +325,7 @@ def build_rules(aff):
 
 
 def build_recommendations(aff):
-    """Lista de ferramentas recomendáveis com link ativo (url_env vazio = ignorada)."""
+    """Lista de ferramentas recomendáveis com link ativo (url_env vazio cai no campo url, se existir)."""
     domain = aff.get("amazon_domain", "amazon.es")
     tag = env("AMAZON_TAG") or aff.get("amazon_tag", "iaemfoco-21")
     out = []
@@ -334,7 +334,7 @@ def build_recommendations(aff):
         if r.get("type") == "amazon_search" and tag:
             url = f"https://www.{domain}/s?k={quote_plus(r['query'])}&tag={quote_plus(tag)}"
         elif r.get("type") == "url_env":
-            url = env(r.get("url_env", ""))
+            url = env(r.get("url_env", "")) or r.get("url")
         elif r.get("type") == "url":
             url = r.get("url")
         if not url or not url.lower().startswith(("http://", "https://")):
