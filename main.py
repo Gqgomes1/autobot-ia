@@ -457,25 +457,96 @@ def render_body(md):
     return "\n".join(blocks)
 
 
-CSS = """:root{--fg:#1b1f24;--muted:#5b6672;--bg:#fafbfc;--card:#fff;--accent:#0b5fff;--line:#e3e7ec}
-*{box-sizing:border-box}body{margin:0;font:17px/1.65 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--fg);background:var(--bg)}
+
+CSS = """@font-face{font-family:"Space Grotesk";src:url("fonts/SpaceGrotesk.woff2") format("woff2");font-weight:400 700;font-display:swap}
+@font-face{font-family:Inter;src:url("fonts/Inter.woff2") format("woff2");font-weight:400 600;font-display:swap}
+:root{--fg:#F3F6FB;--muted:#9FB3CC;--bg:#0A1226;--card:#101a33;--accent:#22D3EE;--line:#1c2a4a;--ciano-escuro:#0E7490}
+*{box-sizing:border-box}body{margin:0;font:17px/1.65 Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--fg);background:var(--bg)}
 header,main,footer{max-width:760px;margin:0 auto;padding:1.2rem}header{border-bottom:1px solid var(--line)}
-header a{color:var(--fg);text-decoration:none;font-weight:700;font-size:1.4rem}header p{margin:.2rem 0 0;color:var(--muted);font-size:.95rem}
-h1{line-height:1.25}h2{margin-top:1.8rem;line-height:1.3}a{color:var(--accent)}
+.brand{display:inline-flex;align-items:center;text-decoration:none}.logo{display:block;height:52px;width:auto}
+.tagline{margin:.45rem 0 0;color:var(--muted);font-size:.95rem}
+.hero{margin:0 0 1.2rem}.hero img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
+h1,h2,.card h2,header .brand{font-family:"Space Grotesk",Inter,system-ui,sans-serif}
+h1{line-height:1.25;font-weight:700}h2{margin-top:1.8rem;line-height:1.3}a{color:var(--accent)}
 .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1rem 1.2rem;margin:1rem 0}
 .card h2{margin:.1rem 0 .3rem;font-size:1.2rem}.meta{color:var(--muted);font-size:.85rem}
-.rec{background:#f1f6ff;border:1px solid #c9dbff;border-radius:10px;padding:.2rem 1.2rem;margin:1.8rem 0}.sub{background:#fff;border:1px solid var(--line);border-radius:10px;padding:.7rem 1rem}
+.rec{background:#0d1c36;border:1px solid #155e75;border-radius:10px;padding:.2rem 1.2rem;margin:1.8rem 0}
+.sub{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.7rem 1rem}
 .disclosure{font-size:.82rem;color:var(--muted);border-top:1px solid var(--line);margin-top:2rem;padding-top:.8rem}
 footer{color:var(--muted);font-size:.85rem}
 """
 
 
-def page_html(cfg, base, title, desc, body_html, canonical, rel_root, extra_head="", og_type="website"):
+def default_og(base):
+    return f"{base}/og_image_1200x630.png" if base else ""
+
+
+def post_og_url(base, docs, slug):
+    if (docs / "posts" / f"{slug}_og_1200x630.png").exists() and base:
+        return f"{base}/posts/{slug}_og_1200x630.png"
+    return default_og(base)
+
+
+def generate_post_image(title, tags, slug, docs):
+    """Gera a imagem 1200x630 do post. Se falhar (sem Cairo, etc.), usa-se a imagem geral."""
+    script = CONFIG_DIR / "brand" / "gerar_post.py"
+    if not script.exists():
+        return None
+    try:
+        import subprocess
+        out = docs / "posts" / f"{slug}_og"
+        docs.joinpath("posts").mkdir(parents=True, exist_ok=True)
+        cat = (tags or ["Notícias"])[0]
+        r = subprocess.run(
+            [__import__("sys").executable, str(script), "--titulo", title, "--categoria", str(cat), "--saida", str(out)],
+            capture_output=True, text=True, timeout=45,
+        )
+        png = Path(str(out) + "_1200x630.png")
+        if r.returncode == 0 and png.exists():
+            extra = Path(str(out) + "_1080x1080.png")
+            if extra.exists():
+                extra.unlink()
+            log(f"[og] {png.name}")
+            return png
+        log(f"[og] falhou (código {r.returncode}): {(r.stderr or r.stdout)[:240]}")
+    except Exception as exc:  # noqa: BLE001
+        log(f"[og] falhou ({type(exc).__name__}: {exc}); uso a imagem geral")
+    return None
+
+
+def page_html(cfg, base, title, desc, body_html, canonical, rel_root, extra_head="", og_type="website",
+              og_image="", hero=False):
     site = cfg["site"]
     esc = lambda s: html.escape(s, quote=True)  # noqa: E731
     title_tag = title if title == site["title"] else truncate(title, 60) + " | " + site["title"]
+    slogan = site.get("slogan") or site.get("description", "")
     canon = f'<link rel="canonical" href="{esc(canonical)}">' if canonical else ""
     feed = f'<link rel="alternate" type="application/rss+xml" title="{esc(site["title"])}" href="{rel_root}feed.xml">'
+    og_img = og_image or default_og(base)
+    og_tags = ""
+    if canonical:
+        og_tags += f'\n<meta property="og:url" content="{esc(canonical)}">'
+    if og_img:
+        og_tags += (
+            f'\n<meta property="og:image" content="{esc(og_img)}">'
+            f'\n<meta property="og:image:width" content="1200">'
+            f'\n<meta property="og:image:height" content="630">'
+            f'\n<meta name="twitter:card" content="summary_large_image">'
+            f'\n<meta name="twitter:image" content="{esc(og_img)}">'
+        )
+    else:
+        og_tags += '\n<meta name="twitter:card" content="summary">'
+    icons = (
+        f'<link rel="icon" href="{rel_root}favicon.ico" sizes="any">'
+        f'<link rel="icon" type="image/png" sizes="32x32" href="{rel_root}favicon-32.png">'
+        f'<link rel="apple-touch-icon" href="{rel_root}apple-touch-icon.png">'
+    )
+    hero_html = ""
+    if hero:
+        hero_html = (
+            f'<div class="hero"><img src="{rel_root}capa_blog_1500x500.png" alt="" '
+            f'width="1500" height="500"></div>'
+        )
     return f"""<!doctype html>
 <html lang="{esc(site.get('language', 'pt-PT'))}">
 <head>
@@ -488,22 +559,25 @@ def page_html(cfg, base, title, desc, body_html, canonical, rel_root, extra_head
 <meta property="og:type" content="{og_type}">
 <meta property="og:site_name" content="{esc(site['title'])}">
 <meta property="og:locale" content="pt_PT">
-<meta property="og:url" content="{esc(canonical)}">
-<meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="{esc(title)}">
 <meta name="twitter:description" content="{esc(desc)}">
 <meta name="robots" content="index,follow,max-image-preview:large">
+{icons}
 {canon}
 {feed}
 <link rel="stylesheet" href="{rel_root}style.css">
+{og_tags}
 {extra_head}
 </head>
 <body>
-<header><a href="{rel_root}index.html">{esc(site['title'])}</a><p>{esc(site['description'])}</p></header>
+<header>
+<a class="brand" href="{rel_root}index.html"><img class="logo" src="{rel_root}assets/logo.svg" alt="{esc(site['title'])}" width="220" height="66"></a>
+<p class="tagline">{esc(slogan)}</p>
+</header>
 <main>
-{body_html}
+{hero_html}{body_html}
 </main>
-<footer>© {now_utc().year} {esc(site['title'])} · Conteúdo curado e resumido automaticamente a partir de fontes públicas, com ligação à fonte original.</footer>
+<footer>© {now_utc().year} {esc(site['title'])} · {esc(slogan)} · Conteúdo curado e resumido automaticamente a partir de fontes públicas, com ligação à fonte original.</footer>
 </body>
 </html>
 """
@@ -521,7 +595,7 @@ def subscribe_box(cfg):
             f'<a href="{html.escape(tg, quote=True)}" rel="noopener" target="_blank">{html.escape(cfg["site"].get("telegram_handle", tg))}</a>.</p>')
 
 
-def build_article_page(cfg, base, post, disclosure, rules, max_links, rec=None):
+def build_article_page(cfg, base, post, disclosure, rules, max_links, rec=None, og_image=""):
     body_html = render_body(post["body"])
     body_html, n = link_affiliates(body_html, rules, max_links, web=True)
     rec_html = ""
@@ -549,15 +623,15 @@ def build_article_page(cfg, base, post, disclosure, rules, max_links, rec=None):
         "author": {"@type": "Organization", "name": cfg["site"]["title"]},
         "publisher": {"@type": "Organization", "name": cfg["site"]["title"]},
         **({"mainEntityOfPage": canonical, "url": canonical} if canonical else {}),
+        **({"image": og_image} if og_image else {}),
     }, ensure_ascii=False)
     safe_ld = ld.replace("</", "<\\/")
     head = f'<script type="application/ld+json">{safe_ld}</script>'
     return page_html(cfg, base, post["title"], truncate(post["excerpt"], 155), inner, canonical, "../", head,
-                     og_type="article"), n
+                     og_type="article", og_image=og_image), n
 
 
 def build_index(cfg, base, posts, disclosure):
-    # o aviso só aparece se houver regras de afiliado ativas (ver write_site)
     cards = []
     for p in posts[:60]:
         cards.append(
@@ -574,7 +648,8 @@ def build_index(cfg, base, posts, disclosure):
                      "description": cfg["site"]["description"], "inLanguage": cfg["site"].get("language", "pt-PT"),
                      **({"url": canonical} if canonical else {})}, ensure_ascii=False).replace("</", "<\\/")
     head = f'<script type="application/ld+json">{ld}</script>'
-    return page_html(cfg, base, cfg["site"]["title"], cfg["site"]["description"], inner, canonical, "", head)
+    return page_html(cfg, base, cfg["site"]["title"], cfg["site"]["description"], inner, canonical, "", head,
+                     og_image=default_og(base), hero=True)
 
 
 def build_feed(cfg, base, posts):
@@ -585,13 +660,18 @@ def build_feed(cfg, base, posts):
         url = f"{base}/posts/{p['slug']}.html"
         pub = dt.datetime.fromisoformat(p["date"]).strftime("%a, %d %b %Y %H:%M:%S +0000")
         items.append(
-            f"<item><title>{esc(p['title'])}</title><link>{esc(url)}</link><guid isPermaLink=\"true\">{esc(url)}</guid>"
+            f'<item><title>{esc(p["title"])}</title><link>{esc(url)}</link><guid isPermaLink="true">{esc(url)}</guid>'
             f"<pubDate>{pub}</pubDate><description>{esc(p['excerpt'])}</description></item>"
         )
+    now = now_utc().strftime("%a, %d %b %Y %H:%M:%S +0000")
     return (
-        '<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel>'
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>'
         f"<title>{esc(site['title'])}</title><link>{esc(base)}/</link>"
-        f"<description>{esc(site['description'])}</description><language>{esc(site.get('language', 'pt-PT'))}</language>"
+        f'<atom:link href="{esc(base)}/feed.xml" rel="self" type="application/rss+xml"/>'
+        f"<description>{esc(site['description'])}</description>"
+        f"<language>{esc(site.get('language', 'pt-PT'))}</language>"
+        f"<lastBuildDate>{now}</lastBuildDate>"
         + "".join(items) + "</channel></rss>\n"
     )
 
@@ -605,6 +685,36 @@ def build_sitemap(base, posts):
             + "".join(urls) + "</urlset>\n")
 
 
+def refresh_existing_posts(docs, cfg, base):
+    """Reaplica o chrome da marca (header, rodapé, favicon, og:image) aos artigos já publicados."""
+    folder = docs / "posts"
+    if not folder.exists():
+        return 0
+    n = 0
+    for path in sorted(folder.glob("*.html")):
+        raw = path.read_text(encoding="utf-8")
+        m = re.search(r"<main>(.*)</main>", raw, re.S)
+        if not m:
+            continue
+        inner = m.group(1).strip()
+        inner = re.sub(r'<div class="hero">.*?</div>', "", inner, count=1, flags=re.S).strip()
+        title_m = re.search(r"<h1>(.*?)</h1>", inner, re.S)
+        title = strip_html(title_m.group(1)) if title_m else path.stem
+        desc_m = re.search(r'<meta name="description" content="([^"]*)"', raw)
+        desc = html.unescape(desc_m.group(1)) if desc_m else title
+        slug = path.stem
+        canonical = f"{base}/posts/{slug}.html" if base else ""
+        og = post_og_url(base, docs, slug)
+        page = page_html(cfg, base, title, desc, inner, canonical, "../", og_type="article", og_image=og)
+        if "Radar IA" in page:
+            page = page.replace("Radar IA", cfg["site"]["title"])
+        write_text(path, page)
+        n += 1
+    if n:
+        log(f"[site] {n} artigo(s) existentes atualizados com a marca IA em Foco")
+    return n
+
+
 def write_site(root, cfg, base, posts, disclosure):
     docs = root / "docs"
     write_text(docs / "style.css", CSS)
@@ -612,8 +722,10 @@ def write_site(root, cfg, base, posts, disclosure):
     write_text(docs / "index.html", build_index(cfg, base, posts, disclosure))
     write_text(docs / "404.html", page_html(cfg, base, "Página não encontrada",
                "Página não encontrada. Volta às últimas notícias de IA.",
-               '<h1>Página não encontrada</h1><p><a href="index.html">Voltar às últimas notícias de IA</a></p>', "", "").replace(
+               '<h1>Página não encontrada</h1><p><a href="index.html">Voltar às últimas notícias de IA</a></p>',
+               f"{base}/404.html" if base else "", "", og_image=default_og(base)).replace(
                '<meta name="robots" content="index,follow,max-image-preview:large">', '<meta name="robots" content="noindex">'))
+    refresh_existing_posts(docs, cfg, base)
     if base:
         write_text(docs / "feed.xml", build_feed(cfg, base, posts))
         write_text(docs / "sitemap.xml", build_sitemap(base, posts))
@@ -725,7 +837,9 @@ def main():
                 "engine": post["engine"]}
         rec = pick_recommendation(post, recs)
         log(f"[rec] {rec['name'] if rec else 'nenhuma (sem links ativos)'}")
-        page, n_links = build_article_page(cfg, base, meta | {"body": post["body"]}, disclosure, rules, max_links, rec)
+        og_path = generate_post_image(post["title"], post["tags"], slug, root / "docs")
+        og_url = f"{base}/posts/{slug}_og_1200x630.png" if (og_path and base) else default_og(base)
+        page, n_links = build_article_page(cfg, base, meta | {"body": post["body"]}, disclosure, rules, max_links, rec, og_url)
         write_text(root / "docs" / "posts" / f"{slug}.html", page)
 
         article_url = f"{base}/posts/{slug}.html" if base else ""

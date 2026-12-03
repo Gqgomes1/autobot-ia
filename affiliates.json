@@ -156,6 +156,27 @@
       "cta": "Ver a Synthesia"
     },
     {
+      "name": "Fliki",
+      "type": "url_env",
+      "url_env": "AFF_FLIKI_URL",
+      "keywords": [
+        "fliki",
+        "texto para vídeo",
+        "text to video",
+        "vídeo com voz",
+        "vídeo a partir de texto",
+        "locução para vídeo",
+        "reels",
+        "shorts",
+        "tiktok",
+        "vídeo para redes sociais",
+        "voiceover para vídeo",
+        "vídeo curto"
+      ],
+      "pitch": "Cria vídeos com voz a partir de um texto, prontos para redes sociais, sem câmara nem estúdio.",
+      "cta": "Experimentar o Fliki"
+    },
+    {
       "name": "Descript",
       "type": "url_env",
       "url_env": "AFF_DESCRIPT_URL",
@@ -199,6 +220,27 @@
       ],
       "pitch": "Assistente de escrita com IA para artigos, anúncios e conteúdos otimizados para SEO.",
       "cta": "Experimentar o Writesonic"
+    },
+    {
+      "name": "Originality.ai",
+      "type": "url_env",
+      "url_env": "AFF_ORIGINALITY_URL",
+      "keywords": [
+        "originality",
+        "plágio",
+        "deteção de plágio",
+        "detetor de IA",
+        "detetar texto de IA",
+        "conteúdo gerado por IA",
+        "autenticidade",
+        "originalidade",
+        "anti-plágio",
+        "verificar plágio",
+        "texto gerado por IA",
+        "detector de IA"
+      ],
+      "pitch": "Deteta texto gerado por IA e plágio, para publicares com mais confiança.",
+      "cta": "Ver o Originality.ai"
     },
     {
       "name": "Hostinger",

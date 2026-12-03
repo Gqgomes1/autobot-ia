@@ -2,7 +2,7 @@ name: autonomous
 
 on:
   schedule:
-    - cron: '0 */6 * * *'
+    - cron: '17 */6 * * *'
   workflow_dispatch:
 
 permissions:
@@ -30,6 +30,13 @@ jobs:
       - name: Instalar dependências
         run: pip install -r requirements.txt
 
+      - name: Dependências opcionais das imagens de partilha
+        continue-on-error: true
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libcairo2
+          pip install cairosvg uharfbuzz Pillow
+
       - name: Correr o bot
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
@@ -49,6 +56,8 @@ jobs:
           AFF_SYNTHESIA_URL: ${{ secrets.AFF_SYNTHESIA_URL }}
           AFF_DESCRIPT_URL: ${{ secrets.AFF_DESCRIPT_URL }}
           AFF_WRITESONIC_URL: ${{ secrets.AFF_WRITESONIC_URL }}
+          AFF_FLIKI_URL: ${{ secrets.AFF_FLIKI_URL }}
+          AFF_ORIGINALITY_URL: ${{ secrets.AFF_ORIGINALITY_URL }}
           XAI_MODEL: ${{ vars.XAI_MODEL }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           GROQ_MODEL: ${{ vars.GROQ_MODEL }}
