@@ -1,6 +1,22 @@
 {
-  "last_run_date": "2026-12-02",
+  "last_run_date": "2026-12-03",
   "posts": [
+    {
+      "date": "2026-12-03T07:22:05+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "A Hugging Face apresentou o VisionPsy2, um avanço notável na tecnologia de modelos de visão e linguagem com menos de mil milhões de parâmetros. Esta inovação aproxima a inteligência artificial avançada dos telemóveis e…",
+      "orig_title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "slug": "2026-12-03-visionpsy2-o-novo-modelo-de-visao-e-linguagem-para-dispositi-cbe7fe",
+      "source_name": "Hugging Face Blog",
+      "source_url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "tags": [
+        "Inteligência Artificial",
+        "Hugging Face",
+        "Produtividade",
+        "Inovação"
+      ],
+      "title": "VisionPsy2: O novo modelo de visão e linguagem para dispositivos"
+    },
     {
       "date": "2026-12-02T20:12:46+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
@@ -24,9 +40,15 @@
       "date": "2026-12-02T20:12:46+00:00",
       "title": "The demand for frontier intelligence",
       "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
+    },
+    "cbe7fe7c43bf2c42": {
+      "date": "2026-12-03T07:22:05+00:00",
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog"
     }
   },
   "titles": [
-    "34c10bdb1cef6579"
+    "34c10bdb1cef6579",
+    "8ab1058277e372ef"
   ]
 }
