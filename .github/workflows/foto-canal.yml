@@ -16,5 +16,5 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: |
           base64 -d assets/perfil_640.b64 > perfil.png
-          curl -sS -F chat_id="$TELEGRAM_CHAT_ID" -F photo=@perfil.png "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/setChatPhoto" | tee r.json
+          curl -sS --form-string chat_id="$TELEGRAM_CHAT_ID" -F photo=@perfil.png "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/setChatPhoto" | tee r.json
           grep -q '"ok":true' r.json
