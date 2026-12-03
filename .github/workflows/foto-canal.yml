@@ -1,0 +1,20 @@
+name: Foto do canal
+on:
+  push:
+    paths:
+      - ".github/workflows/foto-canal.yml"
+      - "assets/perfil_640.b64"
+  workflow_dispatch:
+jobs:
+  foto:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Definir foto do canal
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          base64 -d assets/perfil_640.b64 > perfil.png
+          curl -sS -F chat_id="$TELEGRAM_CHAT_ID" -F photo=@perfil.png "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/setChatPhoto" | tee r.json
+          grep -q '"ok":true' r.json
