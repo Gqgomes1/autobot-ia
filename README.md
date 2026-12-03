@@ -1,4 +1,4 @@
-# Radar IA – bot autónomo de curadoria + afiliados (custo 0 €)
+# IA em Foco – bot autónomo de curadoria + afiliados (custo 0 €)
 
 Bot em Python que, de 6 em 6 horas, corre no **GitHub Actions**:
 lê feeds RSS de IA → escolhe uma notícia nova → pede a um LLM um post em pt-PT →
