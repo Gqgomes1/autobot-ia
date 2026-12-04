@@ -2,6 +2,22 @@
   "last_run_date": "2026-12-04",
   "posts": [
     {
+      "date": "2026-12-04T13:26:31+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "A Inteligência Artificial já consegue redefinir a realidade nos vídeos. Descobre como as novas ferramentas permitem criar múltiplos ângulos a partir de uma única gravação e o impacto que isto traz para a veracidade do…",
+      "orig_title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+      "slug": "2026-12-04-como-a-nova-ia-transforma-videos-reais-em-imagens-de-multipl-48f4bd",
+      "source_name": "The Verge AI",
+      "source_url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+      "tags": [
+        "IA",
+        "Vídeo",
+        "Tecnologia",
+        "Inovação"
+      ],
+      "title": "Como a nova IA transforma vídeos reais em imagens de múltiplos ângulos"
+    },
+    {
       "date": "2026-12-04T07:35:48+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
       "excerpt": "A liderança democrata na Comissão Bancária do Senado norte-americano defende que o líder da Nvidia, Jensen Huang, deve ser alvo de um processo criminal. Em causa estão declarações prestadas ao Congresso que poderão…",
@@ -103,6 +119,11 @@
     }
   ],
   "published": {
+    "48f4bde22a126992": {
+      "date": "2026-12-04T13:26:31+00:00",
+      "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
+    },
     "7d90f4cce3eee6f5": {
       "date": "2026-12-04T07:35:48+00:00",
       "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
@@ -140,6 +161,7 @@
     "9b80a5ffdfc65777",
     "30994d6e03258ed7",
     "6edaade4ae11450c",
-    "dc335c1cfc563702"
+    "dc335c1cfc563702",
+    "65fc262b8144cdc9"
   ]
 }
