@@ -1,6 +1,22 @@
 {
-  "last_run_date": "2026-12-04",
+  "last_run_date": "2026-12-05",
   "posts": [
+    {
+      "date": "2026-12-05T00:54:58+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "Sabias que a OpenAI alcançou receitas anualizadas estimadas em 50 mil milhões de dólares? Descobre os detalhes mais recentes sobre o desempenho financeiro da empresa de inteligência artificial.",
+      "orig_title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "slug": "2026-12-05-openai-regista-receitas-anuais-na-casa-dos-50-mil-milhoes-de-d60c96",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "tags": [
+        "OpenAI",
+        "Inteligência Artificial",
+        "Negócios",
+        "Tecnologia"
+      ],
+      "title": "OpenAI regista receitas anuais na casa dos 50 mil milhões de dólares"
+    },
     {
       "date": "2026-12-04T13:26:31+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
@@ -149,6 +165,11 @@
       "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
       "url": "https://huggingface.co/blog/qvac/visionpsy2-blog"
     },
+    "d60c96e50bc49186": {
+      "date": "2026-12-05T00:54:58+00:00",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+    },
     "e80007847ac4e2bd": {
       "date": "2026-12-03T19:37:59+00:00",
       "title": "Google tapped the studio behind Monument Valley for its new AI game-making tool",
@@ -162,6 +183,7 @@
     "30994d6e03258ed7",
     "6edaade4ae11450c",
     "dc335c1cfc563702",
-    "65fc262b8144cdc9"
+    "65fc262b8144cdc9",
+    "c5828f6778c4ce5c"
   ]
 }
