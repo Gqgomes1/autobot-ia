@@ -2,6 +2,23 @@
   "last_run_date": "2026-12-05",
   "posts": [
     {
+      "date": "2026-12-05T13:36:28+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "A Nvidia justificou o atraso na entrega do seu relatório trimestral apontando o dedo à própria liderança. Num documento enviado à SEC, a empresa destacou problemas com o ambiente gerado pelo topo da hierarquia, enquanto…",
+      "orig_title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "slug": "2026-12-05-nvidia-aponta-falhas-a-propria-lideranca-em-documento-oficia-db164f",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "tags": [
+        "Nvidia",
+        "Jensen Huang",
+        "SEC",
+        "Inteligência Artificial",
+        "Negócios"
+      ],
+      "title": "Nvidia aponta falhas à própria liderança em documento oficial"
+    },
+    {
       "date": "2026-12-05T00:54:58+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
       "excerpt": "Sabias que a OpenAI alcançou receitas anualizadas estimadas em 50 mil milhões de dólares? Descobre os detalhes mais recentes sobre o desempenho financeiro da empresa de inteligência artificial.",
@@ -170,6 +187,11 @@
       "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
       "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
     },
+    "db164f27165d3f6f": {
+      "date": "2026-12-05T13:36:28+00:00",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+    },
     "e80007847ac4e2bd": {
       "date": "2026-12-03T19:37:59+00:00",
       "title": "Google tapped the studio behind Monument Valley for its new AI game-making tool",
@@ -184,6 +206,7 @@
     "6edaade4ae11450c",
     "dc335c1cfc563702",
     "65fc262b8144cdc9",
-    "c5828f6778c4ce5c"
+    "c5828f6778c4ce5c",
+    "87039e844b24ec92"
   ]
 }
