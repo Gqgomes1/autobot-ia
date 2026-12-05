@@ -2,6 +2,23 @@
   "last_run_date": "2026-12-05",
   "posts": [
     {
+      "date": "2026-12-05T23:59:52+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "A OpenAI e a Anthropic emitiram um comunicado conjunto sobre falhas criptográficas recentes que preocupam as autoridades federais. Descobre o impacto real destas descobertas para a segurança digital e como deves encarar…",
+      "orig_title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "slug": "2026-12-05-vulnerabilidades-criptograficas-e-a-ia-o-que-precisas-de-sab-c8965f",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "tags": [
+        "Criptografia",
+        "Segurança",
+        "OpenAI",
+        "Anthropic",
+        "Tecnologia"
+      ],
+      "title": "Vulnerabilidades criptográficas e a IA: o que precisas de saber"
+    },
+    {
       "date": "2026-12-05T15:31:40+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
       "excerpt": "A TSMC vai injetar mais 100 mil milhões de dólares na sua nova fábrica de semicondutores no Arizona. Descobre o impacto deste enorme investimento na produção de tecnologia e hardware para inteligência artificial.",
@@ -198,6 +215,11 @@
       "title": "The demand for frontier intelligence",
       "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
     },
+    "c8965f9fc3a845c3": {
+      "date": "2026-12-05T23:59:52+00:00",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+    },
     "cbe7fe7c43bf2c42": {
       "date": "2026-12-03T07:22:05+00:00",
       "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
@@ -229,6 +251,7 @@
     "65fc262b8144cdc9",
     "c5828f6778c4ce5c",
     "87039e844b24ec92",
-    "96936fb26a84adc3"
+    "96936fb26a84adc3",
+    "8a34f6776c53a7bf"
   ]
 }
