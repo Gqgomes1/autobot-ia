@@ -2,6 +2,23 @@
   "last_run_date": "2026-12-06",
   "posts": [
     {
+      "date": "2026-12-06T19:36:10+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "A Apple está a planear uma nova abordagem para a inteligência artificial. Segundo notícias recentes, a empresa pode vir a lançar uma App Store própria para agentes de IA e aplicações integradas com o assistente Siri…",
+      "orig_title": "Apple could build an App Store for AI agents",
+      "slug": "2026-12-06-a-apple-pondera-criar-uma-app-store-dedicada-a-agentes-de-ia-2d5f45",
+      "source_name": "The Verge AI",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "tags": [
+        "Apple",
+        "Agentes de IA",
+        "Siri",
+        "Inteligência Artificial",
+        "Produtividade"
+      ],
+      "title": "A Apple pondera criar uma App Store dedicada a agentes de IA"
+    },
+    {
       "date": "2026-12-06T07:24:40+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
       "excerpt": "A OpenAI e a Anthropic divulgaram um comunicado conjunto onde revelam ter descoberto fragilidades na base da segurança digital da internet. Estas falhas matemáticas levaram à notificação imediata do governo…",
@@ -202,6 +219,11 @@
     }
   ],
   "published": {
+    "2d5f451276cd678e": {
+      "date": "2026-12-06T19:36:10+00:00",
+      "title": "Apple could build an App Store for AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+    },
     "48f4bde22a126992": {
       "date": "2026-12-04T13:26:31+00:00",
       "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
@@ -275,6 +297,7 @@
     "87039e844b24ec92",
     "96936fb26a84adc3",
     "8a34f6776c53a7bf",
-    "1c5eb0ef24c83b29"
+    "1c5eb0ef24c83b29",
+    "3a4db802c0b30572"
   ]
 }
