@@ -2,6 +2,22 @@
   "last_run_date": "2026-12-06",
   "posts": [
     {
+      "date": "2026-12-06T20:25:25+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "Achas que consegues detetar sempre textos gerados por inteligência artificial? O responsável máximo da Pangram vem agora esclarecer que as ferramentas de deteção não são infalíveis. Descobre o que isto significa para a…",
+      "orig_title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "slug": "2026-12-06-detetor-de-ia-da-pangram-ceo-admite-que-ferramenta-nao-e-inf-4a2e47",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "tags": [
+        "Inteligência Artificial",
+        "Produtividade",
+        "Ferramentas SaaS",
+        "Ética"
+      ],
+      "title": "Detetor de IA da Pangram: CEO admite que ferramenta não é infalível"
+    },
+    {
       "date": "2026-12-06T19:36:10+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
       "excerpt": "A Apple está a planear uma nova abordagem para a inteligência artificial. Segundo notícias recentes, a empresa pode vir a lançar uma App Store própria para agentes de IA e aplicações integradas com o assistente Siri…",
@@ -229,6 +245,11 @@
       "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
       "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
     },
+    "4a2e47593504bf01": {
+      "date": "2026-12-06T20:25:25+00:00",
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
+    },
     "5eba77a44ffc04eb": {
       "date": "2026-12-06T07:24:40+00:00",
       "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
@@ -298,6 +319,7 @@
     "96936fb26a84adc3",
     "8a34f6776c53a7bf",
     "1c5eb0ef24c83b29",
-    "3a4db802c0b30572"
+    "3a4db802c0b30572",
+    "e555d3ebb164271f"
   ]
 }
