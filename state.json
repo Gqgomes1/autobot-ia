@@ -1,6 +1,23 @@
 {
-  "last_run_date": "2026-12-05",
+  "last_run_date": "2026-12-06",
   "posts": [
+    {
+      "date": "2026-12-06T07:24:40+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "A OpenAI e a Anthropic divulgaram um comunicado conjunto onde revelam ter descoberto fragilidades na base da segurança digital da internet. Estas falhas matemáticas levaram à notificação imediata do governo…",
+      "orig_title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "slug": "2026-12-06-openai-e-anthropic-detetam-vulnerabilidades-na-criptografia-5eba77",
+      "source_name": "The Verge AI",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "tags": [
+        "Criptografia",
+        "Segurança",
+        "OpenAI",
+        "Anthropic",
+        "Tecnologia"
+      ],
+      "title": "OpenAI e Anthropic detetam vulnerabilidades na criptografia da internet"
+    },
     {
       "date": "2026-12-05T23:59:52+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
@@ -190,6 +207,11 @@
       "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
       "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
     },
+    "5eba77a44ffc04eb": {
+      "date": "2026-12-06T07:24:40+00:00",
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+    },
     "7d90f4cce3eee6f5": {
       "date": "2026-12-04T07:35:48+00:00",
       "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
@@ -252,6 +274,7 @@
     "c5828f6778c4ce5c",
     "87039e844b24ec92",
     "96936fb26a84adc3",
-    "8a34f6776c53a7bf"
+    "8a34f6776c53a7bf",
+    "1c5eb0ef24c83b29"
   ]
 }
