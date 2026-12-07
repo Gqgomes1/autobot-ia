@@ -1,6 +1,22 @@
 {
-  "last_run_date": "2026-12-06",
+  "last_run_date": "2026-12-07",
   "posts": [
+    {
+      "date": "2026-12-07T07:35:17+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "A startup Anything encerrou a sua ferramenta de criação de aplicações por inteligência artificial apenas um ano após atingir uma avaliação de 100 milhões de dólares. A empresa sugere agora aos seus utilizadores a…",
+      "orig_title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "slug": "2026-12-07-startup-de-programacao-anything-fecha-portas-um-ano-apos-ava-ada9c5",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "tags": [
+        "Inteligência Artificial",
+        "Programação",
+        "Startups",
+        "Produtividade"
+      ],
+      "title": "Startup de programação Anything fecha portas um ano após avaliação de 100M$"
+    },
     {
       "date": "2026-12-06T20:25:25+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
@@ -270,6 +286,11 @@
       "title": "OpenAI slapped with a human rights complaint over its climate pollution",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate"
     },
+    "ada9c56cad5a09a2": {
+      "date": "2026-12-07T07:35:17+00:00",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+    },
     "adf2b8351cf17f13": {
       "date": "2026-12-03T22:23:32+00:00",
       "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
@@ -320,6 +341,7 @@
     "8a34f6776c53a7bf",
     "1c5eb0ef24c83b29",
     "3a4db802c0b30572",
-    "e555d3ebb164271f"
+    "e555d3ebb164271f",
+    "39db5b433d28693a"
   ]
 }
