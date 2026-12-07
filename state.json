@@ -2,6 +2,22 @@
   "last_run_date": "2026-12-07",
   "posts": [
     {
+      "date": "2026-12-07T07:58:31+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "O programa Saturday Night Live não resistiu e satirizou a recente audição de Jensen Huang, o líder da NVIDIA, no Senado americano. Descobre como a comédia abordou este momento marcante da tecnologia e da política.",
+      "orig_title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "slug": "2026-12-07-a-satira-do-snl-a-audicao-de-jensen-huang-no-senado-a86423",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "tags": [
+        "Inteligência Artificial",
+        "NVIDIA",
+        "Tecnologia",
+        "Humor"
+      ],
+      "title": "A sátira do SNL à audição de Jensen Huang no Senado"
+    },
+    {
       "date": "2026-12-07T07:35:17+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
       "excerpt": "A startup Anything encerrou a sua ferramenta de criação de aplicações por inteligência artificial apenas um ano após atingir uma avaliação de 100 milhões de dólares. A empresa sugere agora aos seus utilizadores a…",
@@ -286,6 +302,11 @@
       "title": "OpenAI slapped with a human rights complaint over its climate pollution",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate"
     },
+    "a8642312561aa063": {
+      "date": "2026-12-07T07:58:31+00:00",
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/"
+    },
     "ada9c56cad5a09a2": {
       "date": "2026-12-07T07:35:17+00:00",
       "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
@@ -342,6 +363,7 @@
     "1c5eb0ef24c83b29",
     "3a4db802c0b30572",
     "e555d3ebb164271f",
-    "39db5b433d28693a"
+    "39db5b433d28693a",
+    "4b2e94169023294d"
   ]
 }
