@@ -1,6 +1,22 @@
 {
-  "last_run_date": "2026-12-07",
+  "last_run_date": "2026-12-08",
   "posts": [
+    {
+      "date": "2026-12-08T01:36:11+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "A Inteligência Artificial prepara-se para automatizar os teus pedidos de comida. Uma nova parceria entre a Instinct e a DoorDash permite que agentes autónomos tratem de tudo por ti. Descobre como esta tecnologia vai…",
+      "orig_title": "Instinct and DoorDash team up for agent-led deliveries",
+      "slug": "2026-12-08-instinct-e-doordash-unem-se-para-entregas-geridas-por-agente-6459b2",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "tags": [
+        "Inteligência Artificial",
+        "Automação",
+        "Produtividade",
+        "DoorDash"
+      ],
+      "title": "Instinct e DoorDash unem-se para entregas geridas por agentes de IA"
+    },
     {
       "date": "2026-12-07T07:58:31+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
@@ -287,6 +303,11 @@
       "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
     },
+    "6459b2c09a4f7a6f": {
+      "date": "2026-12-08T01:36:11+00:00",
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
+    },
     "7d90f4cce3eee6f5": {
       "date": "2026-12-04T07:35:48+00:00",
       "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
@@ -364,6 +385,7 @@
     "3a4db802c0b30572",
     "e555d3ebb164271f",
     "39db5b433d28693a",
-    "4b2e94169023294d"
+    "4b2e94169023294d",
+    "b91fcd48fc4ffe5c"
   ]
 }
