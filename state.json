@@ -2,6 +2,22 @@
   "last_run_date": "2026-12-08",
   "posts": [
     {
+      "date": "2026-12-08T01:55:13+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "Sabias que um acordo confidencial entre a Nvidia e as autoridades de Pequim permitiu a laboratórios chineses treinar modelos avançados de linguagem em 2024? Descobre como esta tecnologia influenciou o desenvolvimento do…",
+      "orig_title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "slug": "2026-12-08-acordo-secreto-entre-nvidia-e-pequim-impulsionou-a-ia-na-chi-833f21",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "tags": [
+        "Nvidia",
+        "China",
+        "DeepSeek",
+        "Inteligência Artificial"
+      ],
+      "title": "Acordo secreto entre Nvidia e Pequim impulsionou a IA na China"
+    },
+    {
       "date": "2026-12-08T01:36:11+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
       "excerpt": "A Inteligência Artificial prepara-se para automatizar os teus pedidos de comida. Uma nova parceria entre a Instinct e a DoorDash permite que agentes autónomos tratem de tudo por ti. Descobre como esta tecnologia vai…",
@@ -313,6 +329,11 @@
       "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
       "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"
     },
+    "833f21d04afa9e5b": {
+      "date": "2026-12-08T01:55:13+00:00",
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
+    },
     "8f8f6c91d5e9bb95": {
       "date": "2026-12-05T15:31:40+00:00",
       "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
@@ -386,6 +407,7 @@
     "e555d3ebb164271f",
     "39db5b433d28693a",
     "4b2e94169023294d",
-    "b91fcd48fc4ffe5c"
+    "b91fcd48fc4ffe5c",
+    "cd4a14413cb1e8e7"
   ]
 }
