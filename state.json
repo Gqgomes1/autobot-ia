@@ -2,6 +2,22 @@
   "last_run_date": "2026-12-08",
   "posts": [
     {
+      "date": "2026-12-08T13:40:37+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "A startup Inco captou 45 milhões de dólares para acelerar modelos de Inteligência Artificial com recurso a agentes autónomos. Descobre como esta tecnologia pretende tornar a inferência mais rápida e económica para os…",
+      "orig_title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+      "slug": "2026-12-08-inco-ai-quer-acelerar-a-inferencia-de-ia-com-agentes-fc5913",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+      "tags": [
+        "Inteligência Artificial",
+        "Startups",
+        "Inovação",
+        "Produtividade"
+      ],
+      "title": "Inco AI quer acelerar a inferência de IA com agentes"
+    },
+    {
       "date": "2026-12-08T01:55:13+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
       "excerpt": "Sabias que um acordo confidencial entre a Nvidia e as autoridades de Pequim permitiu a laboratórios chineses treinar modelos avançados de linguagem em 2024? Descobre como esta tecnologia influenciou o desenvolvimento do…",
@@ -388,6 +404,11 @@
       "date": "2026-12-03T19:37:59+00:00",
       "title": "Google tapped the studio behind Monument Valley for its new AI game-making tool",
       "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming"
+    },
+    "fc5913f7f1cd927b": {
+      "date": "2026-12-08T13:40:37+00:00",
+      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/"
     }
   },
   "titles": [
@@ -408,6 +429,7 @@
     "39db5b433d28693a",
     "4b2e94169023294d",
     "b91fcd48fc4ffe5c",
-    "cd4a14413cb1e8e7"
+    "cd4a14413cb1e8e7",
+    "75d07ce1dff2a612"
   ]
 }
