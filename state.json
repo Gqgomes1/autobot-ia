@@ -2,6 +2,22 @@
   "last_run_date": "2026-12-08",
   "posts": [
     {
+      "date": "2026-12-08T18:13:14+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "A nova aplicação da Quiver junta notícias, podcasts, vídeos e publicações de redes sociais numa única linha cronológica. Utiliza inteligência artificial no próprio dispositivo para ajudar a filtrar os conteúdos por…",
+      "orig_title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+      "slug": "2026-12-08-quiver-lanca-leitor-de-noticias-com-inteligencia-artificial-920b7f",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+      "tags": [
+        "Inteligência Artificial",
+        "Produtividade",
+        "Notícias",
+        "Ferramentas"
+      ],
+      "title": "Quiver lança leitor de notícias com inteligência artificial"
+    },
+    {
       "date": "2026-12-08T13:40:37+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
       "excerpt": "A startup Inco captou 45 milhões de dólares para acelerar modelos de Inteligência Artificial com recurso a agentes autónomos. Descobre como esta tecnologia pretende tornar a inferência mais rápida e económica para os…",
@@ -355,6 +371,11 @@
       "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
       "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
     },
+    "920b7f42356a0321": {
+      "date": "2026-12-08T18:13:14+00:00",
+      "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+      "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/"
+    },
     "94bcc8641b1b8f6d": {
       "date": "2026-12-03T22:37:15+00:00",
       "title": "OpenAI slapped with a human rights complaint over its climate pollution",
@@ -430,6 +451,7 @@
     "4b2e94169023294d",
     "b91fcd48fc4ffe5c",
     "cd4a14413cb1e8e7",
-    "75d07ce1dff2a612"
+    "75d07ce1dff2a612",
+    "6c10103d5421db10"
   ]
 }
