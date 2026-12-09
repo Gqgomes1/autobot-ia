@@ -2,6 +2,22 @@
   "last_run_date": "2026-12-09",
   "posts": [
     {
+      "date": "2026-12-09T20:45:57+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "Novas investigações da Citadel Securities e da plataforma Ramp indicam que o paradoxo de Jevons na inteligência artificial pode estar a perder força. Descobre o que isto significa para os custos de infraestrutura e para…",
+      "orig_title": "AI’s Jevons paradox may be losing steam",
+      "slug": "2026-12-09-paradoxo-de-jevons-na-ia-custos-e-investimentos-em-mudanca-0de491",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+      "tags": [
+        "Inteligência Artificial",
+        "SaaS",
+        "Economia",
+        "Produtividade"
+      ],
+      "title": "Paradoxo de Jevons na IA: Custos e Investimentos em Mudança"
+    },
+    {
       "date": "2026-12-09T03:43:00+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
       "excerpt": "Imagina juntar a Tesla e a SpaceX numa única gigante tecnológica. Vários fatores impediram que esta união avançasse, mas as empresas vão continuar a estreitar laços. Descobre o que impede esta megasfusão e como estas…",
@@ -348,6 +364,11 @@
     }
   ],
   "published": {
+    "0de491219cfa48d4": {
+      "date": "2026-12-09T20:45:57+00:00",
+      "title": "AI’s Jevons paradox may be losing steam",
+      "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/"
+    },
     "2d5f451276cd678e": {
       "date": "2026-12-06T19:36:10+00:00",
       "title": "Apple could build an App Store for AI agents",
@@ -475,6 +496,7 @@
     "cd4a14413cb1e8e7",
     "75d07ce1dff2a612",
     "6c10103d5421db10",
-    "11ca80fd8ee2f2d5"
+    "11ca80fd8ee2f2d5",
+    "94cd5cd87dc132cb"
   ]
 }
