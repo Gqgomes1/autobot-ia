@@ -1,6 +1,23 @@
 {
-  "last_run_date": "2026-12-08",
+  "last_run_date": "2026-12-09",
   "posts": [
+    {
+      "date": "2026-12-09T03:43:00+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "Imagina juntar a Tesla e a SpaceX numa única gigante tecnológica. Vários fatores impediram que esta união avançasse, mas as empresas vão continuar a estreitar laços. Descobre o que impede esta megasfusão e como estas…",
+      "orig_title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "slug": "2026-12-09-a-fusao-entre-a-tesla-e-a-spacex-nunca-esteve-nos-planos-rea-a6d090",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+      "tags": [
+        "Tesla",
+        "SpaceX",
+        "Tecnologia",
+        "Elon Musk",
+        "Negócios"
+      ],
+      "title": "A fusão entre a Tesla e a SpaceX nunca esteve nos planos reais"
+    },
     {
       "date": "2026-12-08T18:13:14+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
@@ -381,6 +398,11 @@
       "title": "OpenAI slapped with a human rights complaint over its climate pollution",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate"
     },
+    "a6d090f141b07b5c": {
+      "date": "2026-12-09T03:43:00+00:00",
+      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/"
+    },
     "a8642312561aa063": {
       "date": "2026-12-07T07:58:31+00:00",
       "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
@@ -452,6 +474,7 @@
     "b91fcd48fc4ffe5c",
     "cd4a14413cb1e8e7",
     "75d07ce1dff2a612",
-    "6c10103d5421db10"
+    "6c10103d5421db10",
+    "11ca80fd8ee2f2d5"
   ]
 }
