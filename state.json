@@ -2,6 +2,22 @@
   "last_run_date": "2026-12-11",
   "posts": [
     {
+      "date": "2026-12-11T09:11:32+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "O agente de IA Instinct decidiu avançar com o lançamento de uma aplicação própria, antecipando-se à remoção da sua ferramenta do WhatsApp. Esta mudança afeta várias startups do setor, como a Twin, que também enfrentam…",
+      "orig_title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "slug": "2026-12-11-agente-de-ia-instinct-lanca-a-sua-propria-aplicacao-f2fe3f",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "tags": [
+        "Inteligência Artificial",
+        "Agentes de IA",
+        "Produtividade",
+        "Software"
+      ],
+      "title": "Agente de IA Instinct lança a sua própria aplicação"
+    },
+    {
       "date": "2026-12-11T01:41:09+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
       "excerpt": "Menos de três semanas após a forte subida impulsionada por Jensen Huang, as ações da Nvidia viram-se totalmente corrigidas no mercado. Descobre o ponto de situação e o que isto representa para o setor da inteligência…",
@@ -511,6 +527,11 @@
       "title": "Google tapped the studio behind Monument Valley for its new AI game-making tool",
       "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming"
     },
+    "f2fe3f5e68f9af74": {
+      "date": "2026-12-11T09:11:32+00:00",
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
+    },
     "fc5913f7f1cd927b": {
       "date": "2026-12-08T13:40:37+00:00",
       "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
@@ -541,6 +562,7 @@
     "11ca80fd8ee2f2d5",
     "94cd5cd87dc132cb",
     "6ddca7dc7b7a8a27",
-    "1edf4a0ba4714d1a"
+    "1edf4a0ba4714d1a",
+    "253f14abd509312d"
   ]
 }
