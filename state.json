@@ -1,6 +1,22 @@
 {
-  "last_run_date": "2026-12-10",
+  "last_run_date": "2026-12-11",
   "posts": [
+    {
+      "date": "2026-12-11T01:41:09+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "Menos de três semanas após a forte subida impulsionada por Jensen Huang, as ações da Nvidia viram-se totalmente corrigidas no mercado. Descobre o ponto de situação e o que isto representa para o setor da inteligência…",
+      "orig_title": "Nvidia’s stock gives back its Huang bump entirely",
+      "slug": "2026-12-11-acoes-da-nvidia-perdem-os-ganhos-recentes-no-mercado-tecnolo-5bdecc",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "tags": [
+        "Nvidia",
+        "Mercados",
+        "Inteligência Artificial",
+        "Tecnologia"
+      ],
+      "title": "Ações da Nvidia perdem os ganhos recentes no mercado tecnológico"
+    },
     {
       "date": "2026-12-10T14:23:40+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
@@ -400,6 +416,11 @@
       "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
       "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
     },
+    "5bdecc29ce311baa": {
+      "date": "2026-12-11T01:41:09+00:00",
+      "title": "Nvidia’s stock gives back its Huang bump entirely",
+      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/"
+    },
     "5eba77a44ffc04eb": {
       "date": "2026-12-06T07:24:40+00:00",
       "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
@@ -519,6 +540,7 @@
     "6c10103d5421db10",
     "11ca80fd8ee2f2d5",
     "94cd5cd87dc132cb",
-    "6ddca7dc7b7a8a27"
+    "6ddca7dc7b7a8a27",
+    "1edf4a0ba4714d1a"
   ]
 }
