@@ -2,6 +2,22 @@
   "last_run_date": "2026-12-12",
   "posts": [
     {
+      "date": "2026-12-12T13:37:30+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "As produções de vídeo geradas por inteligência artificial tentam imitar projetos de fãs de baixo orçamento, mas falta-lhes a engenhosidade humana. Descobre porque é que estas criações recentes não conseguem transmitir o…",
+      "orig_title": "AI fan films have none of their low-budget predecessors’ human charm",
+      "slug": "2026-12-12-obras-criadas-com-inteligencia-artificial-perdem-o-encanto-a-a9c456",
+      "source_name": "The Verge AI",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "tags": [
+        "Inteligência Artificial",
+        "Vídeo",
+        "Criatividade",
+        "Ferramentas IA"
+      ],
+      "title": "Obras criadas com Inteligência Artificial perdem o encanto amador"
+    },
+    {
       "date": "2026-12-12T05:49:39+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
       "excerpt": "Conhece a Hyprlabs, a nova empresa de Tim Kentley-Klay. O projeto aposta num robô de entregas inovador que consegue mudar de forma, com um modelo de negócio focado em eliminar as taxas de envio para os clientes.",
@@ -508,6 +524,11 @@
       "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
       "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/"
     },
+    "a9c456a3b56e835a": {
+      "date": "2026-12-12T13:37:30+00:00",
+      "title": "AI fan films have none of their low-budget predecessors’ human charm",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman"
+    },
     "ada9c56cad5a09a2": {
       "date": "2026-12-07T07:35:17+00:00",
       "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
@@ -585,6 +606,7 @@
     "6ddca7dc7b7a8a27",
     "1edf4a0ba4714d1a",
     "253f14abd509312d",
-    "3cbf91e522256ac7"
+    "3cbf91e522256ac7",
+    "a85d77174fdbc371"
   ]
 }
