@@ -1,6 +1,22 @@
 {
-  "last_run_date": "2026-12-11",
+  "last_run_date": "2026-12-12",
   "posts": [
+    {
+      "date": "2026-12-12T05:49:39+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "Conhece a Hyprlabs, a nova empresa de Tim Kentley-Klay. O projeto aposta num robô de entregas inovador que consegue mudar de forma, com um modelo de negócio focado em eliminar as taxas de envio para os clientes.",
+      "orig_title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "slug": "2026-12-12-hyprlabs-o-robo-de-entregas-que-muda-de-forma-491ca8",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "tags": [
+        "Robótica",
+        "Logística",
+        "Inovação",
+        "Tecnologia"
+      ],
+      "title": "Hyprlabs: o robô de entregas que muda de forma"
+    },
     {
       "date": "2026-12-11T09:11:32+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
@@ -427,6 +443,11 @@
       "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
       "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
     },
+    "491ca8157d3b3263": {
+      "date": "2026-12-12T05:49:39+00:00",
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
+    },
     "4a2e47593504bf01": {
       "date": "2026-12-06T20:25:25+00:00",
       "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
@@ -563,6 +584,7 @@
     "94cd5cd87dc132cb",
     "6ddca7dc7b7a8a27",
     "1edf4a0ba4714d1a",
-    "253f14abd509312d"
+    "253f14abd509312d",
+    "3cbf91e522256ac7"
   ]
 }
