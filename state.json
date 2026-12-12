@@ -2,6 +2,23 @@
   "last_run_date": "2026-12-12",
   "posts": [
     {
+      "date": "2026-12-12T22:00:25+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "A Google terá interrompido a sua parceria com a Mercor, uma startup dedicada à etiquetagem de dados. Descobre o impacto desta decisão no ecossistema da inteligência artificial e o que muda na gestão de projetos…",
+      "orig_title": "Google may have paused its work with data labeling startup Mercor",
+      "slug": "2026-12-12-google-suspende-colaboracao-com-a-startup-de-dados-mercor-1fdd10",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "tags": [
+        "Inteligência Artificial",
+        "Google",
+        "Mercor",
+        "Produtividade",
+        "Dados"
+      ],
+      "title": "Google suspende colaboração com a startup de dados Mercor"
+    },
+    {
       "date": "2026-12-12T13:37:30+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
       "excerpt": "As produções de vídeo geradas por inteligência artificial tentam imitar projetos de fãs de baixo orçamento, mas falta-lhes a engenhosidade humana. Descobre porque é que estas criações recentes não conseguem transmitir o…",
@@ -449,6 +466,11 @@
       "title": "AI’s Jevons paradox may be losing steam",
       "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/"
     },
+    "1fdd10391b26468c": {
+      "date": "2026-12-12T22:00:25+00:00",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+    },
     "2d5f451276cd678e": {
       "date": "2026-12-06T19:36:10+00:00",
       "title": "Apple could build an App Store for AI agents",
@@ -607,6 +629,7 @@
     "1edf4a0ba4714d1a",
     "253f14abd509312d",
     "3cbf91e522256ac7",
-    "a85d77174fdbc371"
+    "a85d77174fdbc371",
+    "f5187d929dc24cc3"
   ]
 }
