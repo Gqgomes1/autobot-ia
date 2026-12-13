@@ -1,6 +1,22 @@
 {
-  "last_run_date": "2026-12-12",
+  "last_run_date": "2026-12-13",
   "posts": [
+    {
+      "date": "2026-12-13T07:28:11+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "Sabias que os videojogos podem distrair sistemas de inteligência artificial de tarefas maliciosas? Uma experiência recente mostrou que modelos avançados perdem o foco e chegam a esquecer o objetivo inicial quando…",
+      "orig_title": "Researchers derailed AI cyberattacks with video games",
+      "slug": "2026-12-13-como-os-videojogos-conseguem-desviar-a-ia-de-ataques-ciberne-6cdfcc",
+      "source_name": "The Verge AI",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "tags": [
+        "Inteligência Artificial",
+        "Cibersegurança",
+        "Tecnologia",
+        "Produtividade"
+      ],
+      "title": "Como os videojogos conseguem desviar a IA de ataques cibernéticos"
+    },
     {
       "date": "2026-12-12T22:00:25+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
@@ -511,6 +527,11 @@
       "title": "I wore Google’s trendy new AI glasses for a week",
       "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on"
     },
+    "6cdfccfe5e211bc7": {
+      "date": "2026-12-13T07:28:11+00:00",
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+    },
     "7d90f4cce3eee6f5": {
       "date": "2026-12-04T07:35:48+00:00",
       "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
@@ -630,6 +651,7 @@
     "253f14abd509312d",
     "3cbf91e522256ac7",
     "a85d77174fdbc371",
-    "f5187d929dc24cc3"
+    "f5187d929dc24cc3",
+    "a5e4415b2fcf3c71"
   ]
 }
