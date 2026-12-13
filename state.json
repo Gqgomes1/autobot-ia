@@ -2,6 +2,22 @@
   "last_run_date": "2026-12-13",
   "posts": [
     {
+      "date": "2026-12-13T13:19:09+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "Queres saber como nasce uma IA avançada? Um modelo de linguagem passa por várias fases, desde a recolha de dados da web até ao treino de raciocínio. Descobre como a pré-formação e a otimização transformam dados brutos…",
+      "orig_title": "How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models",
+      "slug": "2026-12-13-como-os-modelos-de-linguagem-sao-criados-do-zero-ao-raciocin-c61e7b",
+      "source_name": "MarkTechPost",
+      "source_url": "https://www.marktechpost.com/2026/12/13/how-llms-are-trained/",
+      "tags": [
+        "InteligenciaArtificial",
+        "Tecnologia",
+        "Produtividade",
+        "SaaS"
+      ],
+      "title": "Como os Modelos de Linguagem são Criados: Do Zero ao Raciocínio"
+    },
+    {
       "date": "2026-12-13T07:28:11+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
       "excerpt": "Sabias que os videojogos podem distrair sistemas de inteligência artificial de tarefas maliciosas? Uma experiência recente mostrou que modelos avançados perdem o foco e chegam a esquecer o objetivo inicial quando…",
@@ -587,6 +603,11 @@
       "title": "The demand for frontier intelligence",
       "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
     },
+    "c61e7b576c2473f3": {
+      "date": "2026-12-13T13:19:09+00:00",
+      "title": "How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models",
+      "url": "https://www.marktechpost.com/2026/12/13/how-llms-are-trained/"
+    },
     "c8965f9fc3a845c3": {
       "date": "2026-12-05T23:59:52+00:00",
       "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
@@ -652,6 +673,7 @@
     "3cbf91e522256ac7",
     "a85d77174fdbc371",
     "f5187d929dc24cc3",
-    "a5e4415b2fcf3c71"
+    "a5e4415b2fcf3c71",
+    "9cba988246665dc1"
   ]
 }
