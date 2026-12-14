@@ -2,6 +2,22 @@
   "last_run_date": "2026-12-14",
   "posts": [
     {
+      "date": "2026-12-14T19:35:57+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "A OpenAI juntou-se ao programa NORAD Tracks Santa para trazer novas atividades interativas para esta época festiva. Podes experimentar o laboratório de Natal para personalizar um duende, criar um brinquedo único ou…",
+      "orig_title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "slug": "2026-12-14-openai-e-norad-levam-inteligencia-artificial-ao-rastreio-de-974ad9",
+      "source_name": "OpenAI News",
+      "source_url": "https://openai.com/index/norad-tracks-santa-2026",
+      "tags": [
+        "Inteligência Artificial",
+        "Inovação",
+        "Natal",
+        "Tecnologia"
+      ],
+      "title": "OpenAI e NORAD levam inteligência artificial ao rastreio de Pai Natal"
+    },
+    {
       "date": "2026-12-14T07:48:05+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
       "excerpt": "Sabias que a segurança é o pedido número um de quem usa o Claude? A Anthropic ouviu quase meio milhão de utilizadores para perceber o impacto da IA nas suas vidas. Descobre os detalhes deste inquérito no nosso novo…",
@@ -610,6 +626,11 @@
       "title": "OpenAI slapped with a human rights complaint over its climate pollution",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate"
     },
+    "974ad9b2839a5e5f": {
+      "date": "2026-12-14T19:35:57+00:00",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-tracks-santa-2026"
+    },
     "a6d090f141b07b5c": {
       "date": "2026-12-09T03:43:00+00:00",
       "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
@@ -718,6 +739,7 @@
     "a5e4415b2fcf3c71",
     "9cba988246665dc1",
     "59902a4dab4e48a6",
-    "59bc44eba3ec351a"
+    "59bc44eba3ec351a",
+    "8cb1ff84a61aaa1e"
   ]
 }
