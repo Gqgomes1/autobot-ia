@@ -2,6 +2,22 @@
   "last_run_date": "2026-12-14",
   "posts": [
     {
+      "date": "2026-12-14T07:48:05+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "Sabias que a segurança é o pedido número um de quem usa o Claude? A Anthropic ouviu quase meio milhão de utilizadores para perceber o impacto da IA nas suas vidas. Descobre os detalhes deste inquérito no nosso novo…",
+      "orig_title": "Claude users’ biggest request is AI safety",
+      "slug": "2026-12-14-a-seguranca-em-ia-e-a-maior-prioridade-dos-utilizadores-do-c-caef79",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "tags": [
+        "Claude",
+        "Anthropic",
+        "Segurança IA",
+        "Produtividade"
+      ],
+      "title": "A segurança em IA é a maior prioridade dos utilizadores do Claude"
+    },
+    {
       "date": "2026-12-14T01:34:12+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
       "excerpt": "A Apple prepara-se para assinalar os vinte anos do iPhone com um conjunto intenso de novos lançamentos em 2027. Descobre o que poderá mudar nos teus dispositivos e na forma como trabalhas com tecnologia móvel.",
@@ -634,6 +650,11 @@
       "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
       "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
     },
+    "caef79540627ec14": {
+      "date": "2026-12-14T07:48:05+00:00",
+      "title": "Claude users’ biggest request is AI safety",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+    },
     "cbe7fe7c43bf2c42": {
       "date": "2026-12-03T07:22:05+00:00",
       "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
@@ -696,6 +717,7 @@
     "f5187d929dc24cc3",
     "a5e4415b2fcf3c71",
     "9cba988246665dc1",
-    "59902a4dab4e48a6"
+    "59902a4dab4e48a6",
+    "59bc44eba3ec351a"
   ]
 }
