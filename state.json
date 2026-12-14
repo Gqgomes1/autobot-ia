@@ -1,6 +1,22 @@
 {
-  "last_run_date": "2026-12-13",
+  "last_run_date": "2026-12-14",
   "posts": [
+    {
+      "date": "2026-12-14T01:34:12+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "A Apple prepara-se para assinalar os vinte anos do iPhone com um conjunto intenso de novos lançamentos em 2027. Descobre o que poderá mudar nos teus dispositivos e na forma como trabalhas com tecnologia móvel.",
+      "orig_title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "slug": "2026-12-14-apple-prepara-oculos-inteligentes-e-novos-iphones-para-2027-19160a",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "tags": [
+        "Apple",
+        "Smartphones",
+        "Tecnologia",
+        "Inovação"
+      ],
+      "title": "Apple prepara óculos inteligentes e novos iPhones para 2027"
+    },
     {
       "date": "2026-12-13T13:19:09+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
@@ -498,6 +514,11 @@
       "title": "AI’s Jevons paradox may be losing steam",
       "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/"
     },
+    "19160af9e800082f": {
+      "date": "2026-12-14T01:34:12+00:00",
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
+    },
     "1fdd10391b26468c": {
       "date": "2026-12-12T22:00:25+00:00",
       "title": "Google may have paused its work with data labeling startup Mercor",
@@ -674,6 +695,7 @@
     "a85d77174fdbc371",
     "f5187d929dc24cc3",
     "a5e4415b2fcf3c71",
-    "9cba988246665dc1"
+    "9cba988246665dc1",
+    "59902a4dab4e48a6"
   ]
 }
