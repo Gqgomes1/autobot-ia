@@ -2,6 +2,22 @@
   "last_run_date": "2026-12-15",
   "posts": [
     {
+      "date": "2026-12-15T10:01:28+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "Descobre quais são os melhores fornecedores de alojamento e inferência para os modelos Kimi K3.1 Pro e DeepSeek V4.1 Flash. Analisamos preços, velocidades e taxas de erro para ajudar-te a escolher a opção ideal para os…",
+      "orig_title": "Best Inference Platforms for Kimi K3.1 Pro and DeepSeek V4.1 Flash (December 2026)",
+      "slug": "2026-12-15-melhores-plataformas-deinferencia-para-kimi-k3-1-pro-e-deeps-83a978",
+      "source_name": "MarkTechPost",
+      "source_url": "https://www.marktechpost.com/2026/12/14/best-inference-platforms-kimi-k3-1-pro-deepseek-v4-1-flash/",
+      "tags": [
+        "Inteligência Artificial",
+        "Modelos de Linguagem",
+        "Infraestrutura de IA",
+        "Produtividade"
+      ],
+      "title": "Melhores Plataformas deInferência para Kimi K3.1 Pro e DeepSeek V4.1 Flash"
+    },
+    {
       "date": "2026-12-15T07:33:25+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
       "excerpt": "A Oracle assegura que tem o capital totalmente financiado até 2030 para expandir as suas capacidades de inteligência artificial. Descobre os detalhes desta estratégia financeira e o que revelam os dados sobre o…",
@@ -632,6 +648,11 @@
       "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
       "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
     },
+    "83a978aa1684f6c4": {
+      "date": "2026-12-15T10:01:28+00:00",
+      "title": "Best Inference Platforms for Kimi K3.1 Pro and DeepSeek V4.1 Flash (December 2026)",
+      "url": "https://www.marktechpost.com/2026/12/14/best-inference-platforms-kimi-k3-1-pro-deepseek-v4-1-flash/"
+    },
     "8f8f6c91d5e9bb95": {
       "date": "2026-12-05T15:31:40+00:00",
       "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
@@ -762,6 +783,7 @@
     "59902a4dab4e48a6",
     "59bc44eba3ec351a",
     "8cb1ff84a61aaa1e",
-    "b9368cedfc6b66b0"
+    "b9368cedfc6b66b0",
+    "d2e0a7cb4f8c730e"
   ]
 }
