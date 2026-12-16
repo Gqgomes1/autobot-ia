@@ -2,6 +2,22 @@
   "last_run_date": "2026-12-16",
   "posts": [
     {
+      "date": "2026-12-16T13:36:27+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "Já experimentaste o novo modo de voz e ecrã da inteligência artificial? O ChatGPT Skydive chegou para mudar a forma como interages com o computador, atuando como um assistente rápido e silencioso. Descobre como funciona…",
+      "orig_title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+      "slug": "2026-12-16-chatgpt-skydive-a-nova-era-do-controlo-por-voz-e-ecra-3fce5f",
+      "source_name": "The Verge AI",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+      "tags": [
+        "Inteligência Artificial",
+        "ChatGPT",
+        "Produtividade",
+        "MacOS"
+      ],
+      "title": "ChatGPT Skydive: A nova era do controlo por voz e ecrã"
+    },
+    {
       "date": "2026-12-16T05:54:07+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
       "excerpt": "A Meta continua a ajustar a sua estratégia de inteligência artificial. Depois de retirar a ferramenta Instinct do WhatsApp, a empresa está a disponibilizar a aplicação Muse no mercado indiano, embora com uma restrição…",
@@ -630,6 +646,11 @@
       "title": "Apple could build an App Store for AI agents",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
     },
+    "3fce5f4bf46a5d05": {
+      "date": "2026-12-16T13:36:27+00:00",
+      "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on"
+    },
     "48f4bde22a126992": {
       "date": "2026-12-04T13:26:31+00:00",
       "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
@@ -828,6 +849,7 @@
     "b9368cedfc6b66b0",
     "d2e0a7cb4f8c730e",
     "88e9f1e1bb59c43f",
-    "deaed6ab20acafb5"
+    "deaed6ab20acafb5",
+    "3f2e0dcfbde0bd3d"
   ]
 }
