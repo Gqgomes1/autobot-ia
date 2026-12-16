@@ -1,6 +1,22 @@
 {
-  "last_run_date": "2026-12-15",
+  "last_run_date": "2026-12-16",
   "posts": [
+    {
+      "date": "2026-12-16T05:54:07+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "A Meta continua a ajustar a sua estratégia de inteligência artificial. Depois de retirar a ferramenta Instinct do WhatsApp, a empresa está a disponibilizar a aplicação Muse no mercado indiano, embora com uma restrição…",
+      "orig_title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "slug": "2026-12-16-meta-lanca-aplicacao-muse-na-india-apos-retirar-instinct-5d88a7",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "tags": [
+        "Meta",
+        "Inteligência Artificial",
+        "Aplicativos",
+        "Tecnologia"
+      ],
+      "title": "Meta lança aplicação Muse na Índia após retirar Instinct"
+    },
     {
       "date": "2026-12-15T19:32:36+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
@@ -634,6 +650,11 @@
       "title": "Nvidia’s stock gives back its Huang bump entirely",
       "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/"
     },
+    "5d88a7249303c6ae": {
+      "date": "2026-12-16T05:54:07+00:00",
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
+    },
     "5eba77a44ffc04eb": {
       "date": "2026-12-06T07:24:40+00:00",
       "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
@@ -806,6 +827,7 @@
     "8cb1ff84a61aaa1e",
     "b9368cedfc6b66b0",
     "d2e0a7cb4f8c730e",
-    "88e9f1e1bb59c43f"
+    "88e9f1e1bb59c43f",
+    "deaed6ab20acafb5"
   ]
 }
