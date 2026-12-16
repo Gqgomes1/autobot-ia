@@ -2,6 +2,22 @@
   "last_run_date": "2026-12-16",
   "posts": [
     {
+      "date": "2026-12-16T17:07:00+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "A OpenAI quer tornar os agentes de IA mais simples e acessíveis no próximo ano. Depois de várias fases de testes e implementação, o foco passa a ser a simplificação para atrair mais utilizadores e superar as barreiras…",
+      "orig_title": "OpenAI thinks AI agents need to get simpler",
+      "slug": "2026-12-16-openai-aposta-na-simplificacao-dos-agentes-de-ia-para-2027-7d6eb1",
+      "source_name": "The Verge AI",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "tags": [
+        "Inteligência Artificial",
+        "OpenAI",
+        "Produtividade",
+        "Agentes de IA"
+      ],
+      "title": "OpenAI aposta na simplificação dos agentes de IA para 2027"
+    },
+    {
       "date": "2026-12-16T13:36:27+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
       "excerpt": "Já experimentaste o novo modo de voz e ecrã da inteligência artificial? O ChatGPT Skydive chegou para mudar a forma como interages com o computador, atuando como um assistente rápido e silencioso. Descobre como funciona…",
@@ -701,6 +717,11 @@
       "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
       "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/"
     },
+    "7d6eb1fe070a1c38": {
+      "date": "2026-12-16T17:07:00+00:00",
+      "title": "OpenAI thinks AI agents need to get simpler",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview"
+    },
     "7d90f4cce3eee6f5": {
       "date": "2026-12-04T07:35:48+00:00",
       "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
@@ -850,6 +871,7 @@
     "d2e0a7cb4f8c730e",
     "88e9f1e1bb59c43f",
     "deaed6ab20acafb5",
-    "3f2e0dcfbde0bd3d"
+    "3f2e0dcfbde0bd3d",
+    "608a9d94331ba8a6"
   ]
 }
