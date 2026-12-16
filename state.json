@@ -2,6 +2,22 @@
   "last_run_date": "2026-12-16",
   "posts": [
     {
+      "date": "2026-12-16T23:59:53+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "A Google revelou o Titanium, um novo modelo de IA avançado focado na cibersegurança. Esta tecnologia já ajudou investigadores a detetar vulnerabilidades de dia zero em sistemas críticos. Descobre como esta ferramenta…",
+      "orig_title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "slug": "2026-12-16-google-lanca-titanium-o-primeiro-modelo-de-ia-dedicado-a-cib-c4216e",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "tags": [
+        "Cibersegurança",
+        "Google",
+        "Inteligência Artificial",
+        "Produtividade"
+      ],
+      "title": "Google lança Titanium, o primeiro modelo de IA dedicado à cibersegurança"
+    },
+    {
       "date": "2026-12-16T17:07:00+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
       "excerpt": "A OpenAI quer tornar os agentes de IA mais simples e acessíveis no próximo ano. Depois de várias fases de testes e implementação, o foco passa a ser a simplificação para atrair mais utilizadores e superar as barreiras…",
@@ -787,6 +803,11 @@
       "title": "The demand for frontier intelligence",
       "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
     },
+    "c4216e1eab126aa1": {
+      "date": "2026-12-16T23:59:53+00:00",
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
+    },
     "c61e7b576c2473f3": {
       "date": "2026-12-13T13:19:09+00:00",
       "title": "How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models",
@@ -872,6 +893,7 @@
     "88e9f1e1bb59c43f",
     "deaed6ab20acafb5",
     "3f2e0dcfbde0bd3d",
-    "608a9d94331ba8a6"
+    "608a9d94331ba8a6",
+    "c51ad7ad649f268f"
   ]
 }
