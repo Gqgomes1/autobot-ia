@@ -2,6 +2,23 @@
   "last_run_date": "2026-12-17",
   "posts": [
     {
+      "date": "2026-12-17T12:55:19+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "Descobre quais são os melhores modelos de decisão de IA de 2026 segundo avaliações independentes. Vê como estas ferramentas escolhem opções e calculam probabilidades sem gerar texto, poupando nos custos de tokens…",
+      "orig_title": "Best AI Decision Models in 2026: 10 Models Ranked and Compared",
+      "slug": "2026-12-17-os-melhores-modelos-de-decisao-de-ia-em-2026-guia-e-comparac-4ba14c",
+      "source_name": "MarkTechPost",
+      "source_url": "https://www.marktechpost.com/2026/12/16/best-ai-decision-models/",
+      "tags": [
+        "Inteligência Artificial",
+        "SaaS",
+        "Automação",
+        "Produtividade",
+        "Ferramentas de IA"
+      ],
+      "title": "Os Melhores Modelos de Decisão de IA em 2026: Guia e Comparação"
+    },
+    {
       "date": "2026-12-17T05:44:35+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
       "excerpt": "A Higgsfield está a destacar-se no competitivo mercado do vídeo gerado por inteligência artificial. Descobre os segredos por trás da rápida expansão desta ferramenta e percebe como pretende manter a liderança frente à…",
@@ -714,6 +731,11 @@
       "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
       "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
     },
+    "4ba14c38678f5ac6": {
+      "date": "2026-12-17T12:55:19+00:00",
+      "title": "Best AI Decision Models in 2026: 10 Models Ranked and Compared",
+      "url": "https://www.marktechpost.com/2026/12/16/best-ai-decision-models/"
+    },
     "5bdecc29ce311baa": {
       "date": "2026-12-11T01:41:09+00:00",
       "title": "Nvidia’s stock gives back its Huang bump entirely",
@@ -916,6 +938,7 @@
     "3f2e0dcfbde0bd3d",
     "608a9d94331ba8a6",
     "c51ad7ad649f268f",
-    "f8c13bcdca6658a8"
+    "f8c13bcdca6658a8",
+    "8363b14ddf29cf1a"
   ]
 }
