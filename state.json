@@ -1,6 +1,22 @@
 {
-  "last_run_date": "2026-12-16",
+  "last_run_date": "2026-12-17",
   "posts": [
+    {
+      "date": "2026-12-17T05:44:35+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "A Higgsfield está a destacar-se no competitivo mercado do vídeo gerado por inteligência artificial. Descobre os segredos por trás da rápida expansão desta ferramenta e percebe como pretende manter a liderança frente à…",
+      "orig_title": "How Higgsfield built a fast-growing business around AI video",
+      "slug": "2026-12-17-como-a-higgsfield-impulsiona-o-crescimento-no-video-com-ia-c98840",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "tags": [
+        "Inteligência Artificial",
+        "Vídeo",
+        "Produtividade",
+        "Tecnologia"
+      ],
+      "title": "Como a Higgsfield impulsiona o crescimento no vídeo com IA"
+    },
     {
       "date": "2026-12-16T23:59:53+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
@@ -818,6 +834,11 @@
       "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
       "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
     },
+    "c98840d649ee9ede": {
+      "date": "2026-12-17T05:44:35+00:00",
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"
+    },
     "caef79540627ec14": {
       "date": "2026-12-14T07:48:05+00:00",
       "title": "Claude users’ biggest request is AI safety",
@@ -894,6 +915,7 @@
     "deaed6ab20acafb5",
     "3f2e0dcfbde0bd3d",
     "608a9d94331ba8a6",
-    "c51ad7ad649f268f"
+    "c51ad7ad649f268f",
+    "f8c13bcdca6658a8"
   ]
 }
