@@ -2,6 +2,22 @@
   "last_run_date": "2026-12-17",
   "posts": [
     {
+      "date": "2026-12-17T21:59:50+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "A Mercor confirmou que vários clientes suspenderam projetos na sequência de um recente incidente de segurança. A direção da empresa veio a público esclarecer a situação, após alegações relativas à atividade da startup…",
+      "orig_title": "Mercor acknowledges customers paused projects after security incident",
+      "slug": "2026-12-17-mercor-admite-pausa-em-projetos-apos-incidente-de-seguranca-1b4a1f",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+      "tags": [
+        "Mercor",
+        "Segurança",
+        "Inteligência Artificial",
+        "SaaS"
+      ],
+      "title": "Mercor admite pausa em projetos após incidente de segurança"
+    },
+    {
       "date": "2026-12-17T12:55:19+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
       "excerpt": "Descobre quais são os melhores modelos de decisão de IA de 2026 segundo avaliações independentes. Vê como estas ferramentas escolhem opções e calculam probabilidades sem gerar texto, poupando nos custos de tokens…",
@@ -696,6 +712,11 @@
       "title": "In 2027, Apple could launch smart glasses and so many iPhones",
       "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
     },
+    "1b4a1f6b47e4e7e4": {
+      "date": "2026-12-17T21:59:50+00:00",
+      "title": "Mercor acknowledges customers paused projects after security incident",
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/"
+    },
     "1fdd10391b26468c": {
       "date": "2026-12-12T22:00:25+00:00",
       "title": "Google may have paused its work with data labeling startup Mercor",
@@ -939,6 +960,7 @@
     "608a9d94331ba8a6",
     "c51ad7ad649f268f",
     "f8c13bcdca6658a8",
-    "8363b14ddf29cf1a"
+    "8363b14ddf29cf1a",
+    "bd491108887d0ed9"
   ]
 }
