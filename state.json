@@ -1,6 +1,22 @@
 {
-  "last_run_date": "2026-12-17",
+  "last_run_date": "2026-12-18",
   "posts": [
+    {
+      "date": "2026-12-18T05:12:16+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "Sabias que a linguagem que escolhes para dar instruções afeta o reconhecimento automático de fala em árabe? Descobre como a ferramenta NVIDIA Nemotron 3.5 Transcribe lida com esta questão técnica.",
+      "orig_title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "slug": "2026-12-18-impacto-da-linguagem-de-comando-no-reconhecimento-de-audio-d-bfb1df",
+      "source_name": "Hugging Face Blog",
+      "source_url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "tags": [
+        "Inteligência Artificial",
+        "NVIDIA",
+        "Áudio",
+        "Tecnologia"
+      ],
+      "title": "Impacto da Linguagem de Comando no Reconhecimento de Áudio da NVIDIA"
+    },
     {
       "date": "2026-12-17T21:59:50+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
@@ -862,6 +878,11 @@
       "title": "The demand for frontier intelligence",
       "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
     },
+    "bfb1dfb3f52ab1a9": {
+      "date": "2026-12-18T05:12:16+00:00",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
+    },
     "c4216e1eab126aa1": {
       "date": "2026-12-16T23:59:53+00:00",
       "title": "Google launches Titanium, its first dedicated frontier cyber model",
@@ -961,6 +982,7 @@
     "c51ad7ad649f268f",
     "f8c13bcdca6658a8",
     "8363b14ddf29cf1a",
-    "bd491108887d0ed9"
+    "bd491108887d0ed9",
+    "0208ae1ef2b06cd4"
   ]
 }
