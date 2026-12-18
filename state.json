@@ -2,6 +2,22 @@
   "last_run_date": "2026-12-18",
   "posts": [
     {
+      "date": "2026-12-18T21:54:41+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "A Anthropic e os investigadores de segurança defendem travagens no desenvolvimento da inteligência artificial para garantir a proteção. No entanto, Wall Street aposta em receitas de biliões de dólares, antecipando uma…",
+      "orig_title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "slug": "2026-12-18-a-corrida-da-ia-anthropic-quer-desacelerar-enquanto-wall-str-fa60cc",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "tags": [
+        "Inteligência Artificial",
+        "Anthropic",
+        "Produtividade",
+        "Tecnologia"
+      ],
+      "title": "A corrida da IA: Anthropic quer desacelerar enquanto Wall Street aposta tudo"
+    },
+    {
       "date": "2026-12-18T12:35:17+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
       "excerpt": "Estás insatisfeito com os recentes problemas de desempenho e bugs no Kilo Code? Vários programadores estão a procurar alternativas após a atualização para a versão 7. Descobre cinco opções mantidas que podes testar hoje…",
@@ -955,6 +971,11 @@
       "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
       "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
     },
+    "fa60cc525b0186ad": {
+      "date": "2026-12-18T21:54:41+00:00",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
+    },
     "fc5913f7f1cd927b": {
       "date": "2026-12-08T13:40:37+00:00",
       "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
@@ -1006,6 +1027,7 @@
     "8363b14ddf29cf1a",
     "bd491108887d0ed9",
     "0208ae1ef2b06cd4",
-    "4026d0861926e98a"
+    "4026d0861926e98a",
+    "66dc5d64622617be"
   ]
 }
