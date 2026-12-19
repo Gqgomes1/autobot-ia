@@ -2,6 +2,22 @@
   "last_run_date": "2026-12-19",
   "posts": [
     {
+      "date": "2026-12-19T11:56:09+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "A OpenAI alargou o modo de voz Skydive do ChatGPT para os computadores com Windows. A funcionalidade, focada na velocidade, permite controlar tarefas no teu computador através da voz. Descobre como podes testar esta…",
+      "orig_title": "ChatGPT’s Skydive voice control is now on Windows",
+      "slug": "2026-12-19-chatgpt-traz-controlo-por-voz-skydive-para-windows-a6e5a7",
+      "source_name": "The Verge AI",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "tags": [
+        "ChatGPT",
+        "Inteligência Artificial",
+        "Windows",
+        "Produtividade"
+      ],
+      "title": "ChatGPT traz controlo por voz Skydive para Windows"
+    },
+    {
       "date": "2026-12-19T05:01:30+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
       "excerpt": "A cibersegurança associada à inteligência artificial tira o sono a muita gente, mas Martin Casado, investidor de destaque da Andreessen Horowitz, tem uma visão diferente. Descobre o que o especialista pensa sobre os…",
@@ -907,6 +923,11 @@
       "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
       "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/"
     },
+    "a6e5a764e5dc6f4a": {
+      "date": "2026-12-19T11:56:09+00:00",
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+    },
     "a8642312561aa063": {
       "date": "2026-12-07T07:58:31+00:00",
       "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
@@ -1050,6 +1071,7 @@
     "0208ae1ef2b06cd4",
     "4026d0861926e98a",
     "66dc5d64622617be",
-    "3e4db7b7a3269fd0"
+    "3e4db7b7a3269fd0",
+    "a40069ce2f1ac788"
   ]
 }
