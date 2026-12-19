@@ -2,6 +2,22 @@
   "last_run_date": "2026-12-19",
   "posts": [
     {
+      "date": "2026-12-19T21:12:54+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "A introdução apressada de uma nova tecnologia baseada em inteligência artificial no controlo de tráfego aéreo está a gerar frustração. Descobre os detalhes sobre os desafios enfrentados pelos profissionais no terreno.",
+      "orig_title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "slug": "2026-12-19-ferramenta-de-ia-da-faa-gera-confusao-entre-controladores-ae-ab0fb5",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "tags": [
+        "Inteligência Artificial",
+        "Produtividade",
+        "Tecnologia",
+        "Empresas"
+      ],
+      "title": "Ferramenta de IA da FAA gera confusão entre controladores aéreos"
+    },
+    {
       "date": "2026-12-19T16:58:21+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
       "excerpt": "O lançamento de Grand Theft Auto VI mostrou o poder da criatividade humana e da atenção ao detalhe. Contudo, no setor da inteligência artificial, há quem acredite que a tecnologia conseguirá replicar feitos semelhantes…",
@@ -954,6 +970,11 @@
       "title": "AI fan films have none of their low-budget predecessors’ human charm",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman"
     },
+    "ab0fb5c294ff6c65": {
+      "date": "2026-12-19T21:12:54+00:00",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+    },
     "ada9c56cad5a09a2": {
       "date": "2026-12-07T07:35:17+00:00",
       "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
@@ -1094,6 +1115,7 @@
     "66dc5d64622617be",
     "3e4db7b7a3269fd0",
     "a40069ce2f1ac788",
-    "6ba095672167fe8e"
+    "6ba095672167fe8e",
+    "2dd9d550bb77ec9a"
   ]
 }
