@@ -1,6 +1,22 @@
 {
-  "last_run_date": "2026-12-18",
+  "last_run_date": "2026-12-19",
   "posts": [
+    {
+      "date": "2026-12-19T05:01:30+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "A cibersegurança associada à inteligência artificial tira o sono a muita gente, mas Martin Casado, investidor de destaque da Andreessen Horowitz, tem uma visão diferente. Descobre o que o especialista pensa sobre os…",
+      "orig_title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "slug": "2026-12-19-investidor-da-andreessen-horowitz-desvaloriza-riscos-de-ia-n-ea2ada",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "tags": [
+        "Inteligência Artificial",
+        "Cibersegurança",
+        "Produtividade",
+        "Tecnologia"
+      ],
+      "title": "Investidor da Andreessen Horowitz desvaloriza riscos de IA na cibersegurança"
+    },
     {
       "date": "2026-12-18T21:54:41+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
@@ -966,6 +982,11 @@
       "title": "Google tapped the studio behind Monument Valley for its new AI game-making tool",
       "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming"
     },
+    "ea2adad4b04c4692": {
+      "date": "2026-12-19T05:01:30+00:00",
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
+    },
     "f2fe3f5e68f9af74": {
       "date": "2026-12-11T09:11:32+00:00",
       "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
@@ -1028,6 +1049,7 @@
     "bd491108887d0ed9",
     "0208ae1ef2b06cd4",
     "4026d0861926e98a",
-    "66dc5d64622617be"
+    "66dc5d64622617be",
+    "3e4db7b7a3269fd0"
   ]
 }
