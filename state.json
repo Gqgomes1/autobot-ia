@@ -2,6 +2,22 @@
   "last_run_date": "2026-12-20",
   "posts": [
     {
+      "date": "2026-12-20T12:03:28+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "A OpenAI afirma ter resolvido a famosa conjectura de Birch e Swinnerton-Dyer, um dos difíceis problemas do Prémio do Milénio. Esta conquista demonstra o avanço acelerado da inteligência artificial na matemática pura…",
+      "orig_title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "slug": "2026-12-20-openai-resolve-um-dos-maiores-problemas-matematicos-do-mundo-8eb530",
+      "source_name": "The Verge AI",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "tags": [
+        "Inteligência Artificial",
+        "Matemática",
+        "OpenAI",
+        "Inovação"
+      ],
+      "title": "OpenAI resolve um dos maiores problemas matemáticos do mundo"
+    },
+    {
       "date": "2026-12-20T04:52:28+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
       "excerpt": "A Anthropic admitiu recentemente que previa uma forte contestação a uma nova abordagem nas suas restrições de investigação. Esta decisão levanta dúvidas no setor tecnológico sobre os verdadeiros motivos da empresa. Lê o…",
@@ -951,6 +967,11 @@
       "title": "Best Inference Platforms for Kimi K3.1 Pro and DeepSeek V4.1 Flash (December 2026)",
       "url": "https://www.marktechpost.com/2026/12/14/best-inference-platforms-kimi-k3-1-pro-deepseek-v4-1-flash/"
     },
+    "8eb530568dbecf8e": {
+      "date": "2026-12-20T12:03:28+00:00",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+    },
     "8f8f6c91d5e9bb95": {
       "date": "2026-12-05T15:31:40+00:00",
       "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
@@ -1138,6 +1159,7 @@
     "a40069ce2f1ac788",
     "6ba095672167fe8e",
     "2dd9d550bb77ec9a",
-    "99d63dfd4ca55808"
+    "99d63dfd4ca55808",
+    "6bb83409b6f7231f"
   ]
 }
