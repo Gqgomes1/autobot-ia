@@ -2,6 +2,22 @@
   "last_run_date": "2026-12-20",
   "posts": [
     {
+      "date": "2026-12-20T17:16:12+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "A inteligência artificial já não se limita aos computadores. Martin Casado, da a16z, está a construir um mundo persistente inspirado no Westworld e a entregar a sua casa ao Grokbot. Descobre como a ficção científica se…",
+      "orig_title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "slug": "2026-12-20-martin-casado-e-a-obsessao-pela-ia-do-westworld-a-casa-intel-9fbc68",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "tags": [
+        "Inteligência Artificial",
+        "Inovação",
+        "Produtividade",
+        "Automação"
+      ],
+      "title": "Martin Casado e a obsessão pela IA: do Westworld à casa inteligente"
+    },
+    {
       "date": "2026-12-20T12:03:28+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
       "excerpt": "A OpenAI afirma ter resolvido a famosa conjectura de Birch e Swinnerton-Dyer, um dos difíceis problemas do Prémio do Milénio. Esta conquista demonstra o avanço acelerado da inteligência artificial na matemática pura…",
@@ -992,6 +1008,11 @@
       "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
       "url": "https://openai.com/index/norad-tracks-santa-2026"
     },
+    "9fbc684402e29424": {
+      "date": "2026-12-20T17:16:12+00:00",
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/"
+    },
     "a6d090f141b07b5c": {
       "date": "2026-12-09T03:43:00+00:00",
       "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
@@ -1160,6 +1181,7 @@
     "6ba095672167fe8e",
     "2dd9d550bb77ec9a",
     "99d63dfd4ca55808",
-    "6bb83409b6f7231f"
+    "6bb83409b6f7231f",
+    "0d96001b528ae62a"
   ]
 }
