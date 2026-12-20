@@ -2,6 +2,22 @@
   "last_run_date": "2026-12-20",
   "posts": [
     {
+      "date": "2026-12-20T21:30:25+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "O Senado dos Estados Unidos aprovou novas regras para a exportação de semicondutores. A proposta segue agora para a Câmara dos Representantes, onde poderá ser votada já na próxima segunda-feira. Descobre os detalhes…",
+      "orig_title": "US Senate passes new chip export controls",
+      "slug": "2026-12-20-senado-norte-americano-aprova-novas-restricoes-a-exportacao-998e99",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "tags": [
+        "Inteligência Artificial",
+        "Semicondutores",
+        "Tecnologia",
+        "Negócios"
+      ],
+      "title": "Senado norte-americano aprova novas restrições à exportação de chips"
+    },
+    {
       "date": "2026-12-20T17:16:12+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
       "excerpt": "A inteligência artificial já não se limita aos computadores. Martin Casado, da a16z, está a construir um mundo persistente inspirado no Westworld e a entregar a sua casa ao Grokbot. Descobre como a ficção científica se…",
@@ -1008,6 +1024,11 @@
       "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
       "url": "https://openai.com/index/norad-tracks-santa-2026"
     },
+    "998e9911033b9622": {
+      "date": "2026-12-20T21:30:25+00:00",
+      "title": "US Senate passes new chip export controls",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+    },
     "9fbc684402e29424": {
       "date": "2026-12-20T17:16:12+00:00",
       "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
@@ -1182,6 +1203,7 @@
     "2dd9d550bb77ec9a",
     "99d63dfd4ca55808",
     "6bb83409b6f7231f",
-    "0d96001b528ae62a"
+    "0d96001b528ae62a",
+    "46da007bda357947"
   ]
 }
