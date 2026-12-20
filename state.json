@@ -1,6 +1,22 @@
 {
-  "last_run_date": "2026-12-19",
+  "last_run_date": "2026-12-20",
   "posts": [
+    {
+      "date": "2026-12-20T04:52:28+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "A Anthropic admitiu recentemente que previa uma forte contestação a uma nova abordagem nas suas restrições de investigação. Esta decisão levanta dúvidas no setor tecnológico sobre os verdadeiros motivos da empresa. Lê o…",
+      "orig_title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "slug": "2026-12-20-restricoes-da-anthropic-na-investigacao-seguranca-ou-estrate-0a7cb7",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "tags": [
+        "Inteligência Artificial",
+        "Anthropic",
+        "Segurança",
+        "Tecnologia"
+      ],
+      "title": "Restrições da Anthropic na investigação: segurança ou estratégia?"
+    },
     {
       "date": "2026-12-19T21:12:54+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
@@ -815,6 +831,11 @@
     }
   ],
   "published": {
+    "0a7cb7050698551f": {
+      "date": "2026-12-20T04:52:28+00:00",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+    },
     "0de491219cfa48d4": {
       "date": "2026-12-09T20:45:57+00:00",
       "title": "AI’s Jevons paradox may be losing steam",
@@ -1116,6 +1137,7 @@
     "3e4db7b7a3269fd0",
     "a40069ce2f1ac788",
     "6ba095672167fe8e",
-    "2dd9d550bb77ec9a"
+    "2dd9d550bb77ec9a",
+    "99d63dfd4ca55808"
   ]
 }
