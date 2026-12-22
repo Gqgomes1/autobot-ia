@@ -2,6 +2,22 @@
   "last_run_date": "2026-12-22",
   "posts": [
     {
+      "date": "2026-12-22T22:59:31+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "O pendente de inteligência artificial da Friend prepara-se para realizar novas tarefas, como navegar na web e fazer compras. No entanto, esta evolução traz uma mudança radical de estratégia: a startup transita para um…",
+      "orig_title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "slug": "2026-12-22-pingente-de-ia-ganha-novas-funcoes-e-muda-para-modelo-premiu-4916f4",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "tags": [
+        "Inteligência Artificial",
+        "Hardware",
+        "Produtividade",
+        "Tendências"
+      ],
+      "title": "Pingente de IA ganha novas funções e muda para modelo premium"
+    },
+    {
       "date": "2026-12-22T13:54:22+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
       "excerpt": "A Meta enfrenta um processo antitruste na Índia dias após o lançamento do assistente Muse no WhatsApp. Uma associação sem fins lucrativos pede que o regulador bloqueie a ferramenta caso a plataforma não permita…",
@@ -993,6 +1009,11 @@
       "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
       "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
     },
+    "4916f460d95c00c8": {
+      "date": "2026-12-22T22:59:31+00:00",
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
+    },
     "491ca8157d3b3263": {
       "date": "2026-12-12T05:49:39+00:00",
       "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
@@ -1287,6 +1308,7 @@
     "6a6a98a99e7fdb7b",
     "6ae1fe61a829bcae",
     "85d2ed0fcebb8253",
-    "0ca812f2b2ca2ec2"
+    "0ca812f2b2ca2ec2",
+    "95e5c2b59598e7fa"
   ]
 }
