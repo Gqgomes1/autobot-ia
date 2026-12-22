@@ -2,6 +2,22 @@
   "last_run_date": "2026-12-22",
   "posts": [
     {
+      "date": "2026-12-22T13:54:22+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "A Meta enfrenta um processo antitruste na Índia dias após o lançamento do assistente Muse no WhatsApp. Uma associação sem fins lucrativos pede que o regulador bloqueie a ferramenta caso a plataforma não permita…",
+      "orig_title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "slug": "2026-12-22-meta-enfrenta-queixa-antitruste-na-india-por-causa-do-assist-55d207",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "tags": [
+        "Inteligência Artificial",
+        "Meta",
+        "WhatsApp",
+        "Regulação"
+      ],
+      "title": "Meta enfrenta queixa antitruste na Índia por causa do assistente Muse"
+    },
+    {
       "date": "2026-12-22T00:28:38+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
       "excerpt": "Satya Nadella criticou abertamente os laboratórios de inteligência artificial por provocarem riscos de segurança informática e depois venderem soluções para os resolver. Descobre os detalhes desta tomada de posição e o…",
@@ -997,6 +1013,11 @@
       "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
       "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
     },
+    "55d207cb0ca7c29d": {
+      "date": "2026-12-22T13:54:22+00:00",
+      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
+    },
     "5bdecc29ce311baa": {
       "date": "2026-12-11T01:41:09+00:00",
       "title": "Nvidia’s stock gives back its Huang bump entirely",
@@ -1265,6 +1286,7 @@
     "46da007bda357947",
     "6a6a98a99e7fdb7b",
     "6ae1fe61a829bcae",
-    "85d2ed0fcebb8253"
+    "85d2ed0fcebb8253",
+    "0ca812f2b2ca2ec2"
   ]
 }
