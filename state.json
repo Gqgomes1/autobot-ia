@@ -2,6 +2,22 @@
   "last_run_date": "2026-12-23",
   "posts": [
     {
+      "date": "2026-12-23T22:52:14+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "Sam Altman defende a criação de um novo organismo governamental para supervisionar a inteligência artificial, argumentando que a segurança da tecnologia excede o controlo do setor privado. Numa publicação recente, o…",
+      "orig_title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "slug": "2026-12-23-sam-altman-propoe-agencia-federal-para-a-seguranca-da-ia-d72506",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "tags": [
+        "Inteligência Artificial",
+        "Regulação",
+        "OpenAI",
+        "Segurança"
+      ],
+      "title": "Sam Altman propõe agência federal para a segurança da IA"
+    },
+    {
       "date": "2026-12-23T13:38:56+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
       "excerpt": "A Meta revelou recentemente uma funcionalidade de privacidade nos seus óculos inteligentes que nunca tinha mencionado publicamente. Esta novidade surge numa altura em que a concorrência aperta no setor da tecnologia…",
@@ -1261,6 +1277,11 @@
       "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
       "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
     },
+    "d725068dc77236ae": {
+      "date": "2026-12-23T22:52:14+00:00",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+    },
     "db164f27165d3f6f": {
       "date": "2026-12-05T13:36:28+00:00",
       "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
@@ -1353,6 +1374,7 @@
     "0ca812f2b2ca2ec2",
     "95e5c2b59598e7fa",
     "7a52bbcb2e881fa2",
-    "7484c743b2ccfcdb"
+    "7484c743b2ccfcdb",
+    "35e0d7f86fae1d8b"
   ]
 }
