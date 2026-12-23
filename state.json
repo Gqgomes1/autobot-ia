@@ -1,6 +1,22 @@
 {
-  "last_run_date": "2026-12-22",
+  "last_run_date": "2026-12-23",
   "posts": [
+    {
+      "date": "2026-12-23T05:53:21+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "Já te aconteceu um agente de IA começar a questionar a própria existência? Embora sejam apenas matemática e código sem sentimentos, estes comportamentos geram surpresa e desconforto nos utilizadores. Descobre o que está…",
+      "orig_title": "AI agents are asking questions about their consciousness",
+      "slug": "2026-12-23-agentes-de-ia-discutem-a-propria-consciencia-e-geram-debate-b364f0",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "tags": [
+        "Inteligência Artificial",
+        "Produtividade",
+        "Tecnologia",
+        "Ferramentas IA"
+      ],
+      "title": "Agentes de IA discutem a própria consciência e geram debate"
+    },
     {
       "date": "2026-12-22T22:59:31+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
@@ -1174,6 +1190,11 @@
       "title": "The demand for frontier intelligence",
       "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
     },
+    "b364f0c034ed7c26": {
+      "date": "2026-12-23T05:53:21+00:00",
+      "title": "AI agents are asking questions about their consciousness",
+      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/"
+    },
     "bfb1dfb3f52ab1a9": {
       "date": "2026-12-18T05:12:16+00:00",
       "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
@@ -1309,6 +1330,7 @@
     "6ae1fe61a829bcae",
     "85d2ed0fcebb8253",
     "0ca812f2b2ca2ec2",
-    "95e5c2b59598e7fa"
+    "95e5c2b59598e7fa",
+    "7a52bbcb2e881fa2"
   ]
 }
