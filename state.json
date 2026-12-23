@@ -2,6 +2,22 @@
   "last_run_date": "2026-12-23",
   "posts": [
     {
+      "date": "2026-12-23T13:38:56+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "A Meta revelou recentemente uma funcionalidade de privacidade nos seus óculos inteligentes que nunca tinha mencionado publicamente. Esta novidade surge numa altura em que a concorrência aperta no setor da tecnologia…",
+      "orig_title": "Meta is glasslighting me on smart glasses privacy",
+      "slug": "2026-12-23-a-polemica-privacidade-dos-oculos-inteligentes-da-meta-7caa49",
+      "source_name": "The Verge AI",
+      "source_url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+      "tags": [
+        "Inteligência Artificial",
+        "Privacidade",
+        "Tecnologia",
+        "Meta"
+      ],
+      "title": "A polémica privacidade dos óculos inteligentes da Meta"
+    },
+    {
       "date": "2026-12-23T05:53:21+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
       "excerpt": "Já te aconteceu um agente de IA começar a questionar a própria existência? Embora sejam apenas matemática e código sem sentimentos, estes comportamentos geram surpresa e desconforto nos utilizadores. Descobre o que está…",
@@ -1090,6 +1106,11 @@
       "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
       "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/"
     },
+    "7caa49f7c8000879": {
+      "date": "2026-12-23T13:38:56+00:00",
+      "title": "Meta is glasslighting me on smart glasses privacy",
+      "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses"
+    },
     "7d6eb1fe070a1c38": {
       "date": "2026-12-16T17:07:00+00:00",
       "title": "OpenAI thinks AI agents need to get simpler",
@@ -1331,6 +1352,7 @@
     "85d2ed0fcebb8253",
     "0ca812f2b2ca2ec2",
     "95e5c2b59598e7fa",
-    "7a52bbcb2e881fa2"
+    "7a52bbcb2e881fa2",
+    "7484c743b2ccfcdb"
   ]
 }
