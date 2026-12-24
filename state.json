@@ -2,6 +2,22 @@
   "last_run_date": "2026-12-24",
   "posts": [
     {
+      "date": "2026-12-24T13:44:12+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "A SpaceX recebeu luz verde para lançar até um milhão de satélites com centros de dados para a órbita terrestre baixa. Descobre como esta aposta no programa Starmind pretende responder à crescente procura por poder de…",
+      "orig_title": "The night sky is not your server farm",
+      "slug": "2026-12-24-espaco-orbita-centros-de-dados-em-orbita-terrestre-34700f",
+      "source_name": "The Verge AI",
+      "source_url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "tags": [
+        "Espaço",
+        "Centros de Dados",
+        "Computação",
+        "Tecnologia"
+      ],
+      "title": "Espaço órbita: centros de dados em órbita terrestre"
+    },
+    {
       "date": "2026-12-24T05:57:33+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
       "excerpt": "Já te perguntaste como será o futuro das empresas geridas por inteligência artificial? Na Anthropic, dezenas de milhares de agentes já operam a organização, deixando os humanos a tentar acompanhar o ritmo. Descobre o…",
@@ -1058,6 +1074,11 @@
       "title": "Apple could build an App Store for AI agents",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
     },
+    "34700f698502ae96": {
+      "date": "2026-12-24T13:44:12+00:00",
+      "title": "The night sky is not your server farm",
+      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky"
+    },
     "3807955d3ae2d522": {
       "date": "2026-12-18T12:35:17+00:00",
       "title": "Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To",
@@ -1397,6 +1418,7 @@
     "7a52bbcb2e881fa2",
     "7484c743b2ccfcdb",
     "35e0d7f86fae1d8b",
-    "d82c89c1c898c666"
+    "d82c89c1c898c666",
+    "7b44e493dc02c3d6"
   ]
 }
