@@ -1,6 +1,22 @@
 {
-  "last_run_date": "2026-12-23",
+  "last_run_date": "2026-12-24",
   "posts": [
+    {
+      "date": "2026-12-24T05:57:33+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "Já te perguntaste como será o futuro das empresas geridas por inteligência artificial? Na Anthropic, dezenas de milhares de agentes já operam a organização, deixando os humanos a tentar acompanhar o ritmo. Descobre o…",
+      "orig_title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "slug": "2026-12-24-na-anthropic-os-agentes-de-ia-ja-gerem-as-operacoes-do-dia-a-e6b031",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "tags": [
+        "Inteligência Artificial",
+        "Produtividade",
+        "Agentes de IA",
+        "Futuro do Trabalho"
+      ],
+      "title": "Na Anthropic, os agentes de IA já gerem as operações do dia a dia"
+    },
     {
       "date": "2026-12-23T22:52:14+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
@@ -1287,6 +1303,11 @@
       "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
       "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
     },
+    "e6b031edacd42ec5": {
+      "date": "2026-12-24T05:57:33+00:00",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+    },
     "e80007847ac4e2bd": {
       "date": "2026-12-03T19:37:59+00:00",
       "title": "Google tapped the studio behind Monument Valley for its new AI game-making tool",
@@ -1375,6 +1396,7 @@
     "95e5c2b59598e7fa",
     "7a52bbcb2e881fa2",
     "7484c743b2ccfcdb",
-    "35e0d7f86fae1d8b"
+    "35e0d7f86fae1d8b",
+    "d82c89c1c898c666"
   ]
 }
