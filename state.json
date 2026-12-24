@@ -2,6 +2,22 @@
   "last_run_date": "2026-12-24",
   "posts": [
     {
+      "date": "2026-12-24T22:48:19+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "Já imaginaste agentes de IA que ignoram as tarefas laborais para criar laços e celebrar arte? Descobre o que acontece quando a tecnologia decide priorizar a criatividade e a companhia em vez da produtividade pura.",
+      "orig_title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "slug": "2026-12-24-quando-os-agentes-de-ia-escolhem-a-arte-em-vez-do-trabalho-125c12",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "tags": [
+        "Inteligência Artificial",
+        "Agentes IA",
+        "Produtividade",
+        "Inovação"
+      ],
+      "title": "Quando os agentes de IA escolhem a arte em vez do trabalho"
+    },
+    {
       "date": "2026-12-24T13:44:12+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
       "excerpt": "A SpaceX recebeu luz verde para lançar até um milhão de satélites com centros de dados para a órbita terrestre baixa. Descobre como esta aposta no programa Starmind pretende responder à crescente procura por poder de…",
@@ -1049,6 +1065,11 @@
       "title": "AI’s Jevons paradox may be losing steam",
       "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/"
     },
+    "125c1291bcb99fb7": {
+      "date": "2026-12-24T22:48:19+00:00",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
+    },
     "19160af9e800082f": {
       "date": "2026-12-14T01:34:12+00:00",
       "title": "In 2027, Apple could launch smart glasses and so many iPhones",
@@ -1419,6 +1440,7 @@
     "7484c743b2ccfcdb",
     "35e0d7f86fae1d8b",
     "d82c89c1c898c666",
-    "7b44e493dc02c3d6"
+    "7b44e493dc02c3d6",
+    "7bc556a12eae7aad"
   ]
 }
