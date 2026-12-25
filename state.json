@@ -1,6 +1,22 @@
 {
-  "last_run_date": "2026-12-24",
+  "last_run_date": "2026-12-25",
   "posts": [
+    {
+      "date": "2026-12-25T05:53:35+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "O Rabbit R1 recebeu uma atualização profunda com o novo sistema operativo OS3, apelidado de renascimento para o dispositivo. Esta nova versão tenta corrigir as falhas iniciais da tecnologia com um sistema centrado em…",
+      "orig_title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "slug": "2026-12-25-rabbit-r1-renovado-sistema-operativo-os3-traz-nova-vida-ao-d-3a7221",
+      "source_name": "The Verge AI",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "tags": [
+        "Inteligência Artificial",
+        "Rabbit R1",
+        "Hardware",
+        "Produtividade"
+      ],
+      "title": "Rabbit R1 renovado: sistema operativo OS3 traz nova vida ao dispositivo"
+    },
     {
       "date": "2026-12-24T22:48:19+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
@@ -1105,6 +1121,11 @@
       "title": "Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To",
       "url": "https://www.marktechpost.com/2026/12/18/leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to/"
     },
+    "3a72219d3dbc15ac": {
+      "date": "2026-12-25T05:53:35+00:00",
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
+    },
     "3fce5f4bf46a5d05": {
       "date": "2026-12-16T13:36:27+00:00",
       "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
@@ -1441,6 +1462,7 @@
     "35e0d7f86fae1d8b",
     "d82c89c1c898c666",
     "7b44e493dc02c3d6",
-    "7bc556a12eae7aad"
+    "7bc556a12eae7aad",
+    "2ef077968210ad18"
   ]
 }
