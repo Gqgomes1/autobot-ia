@@ -2,6 +2,22 @@
   "last_run_date": "2026-12-25",
   "posts": [
     {
+      "date": "2026-12-25T13:37:31+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "O regresso de Jensen Huang à liderança da NVIDIA parecia uma ideia arriscada. Dias depois, as declarações no congresso revelaram um líder aparentemente desligado da realidade. Descobre o que este momento revela sobre o…",
+      "orig_title": "Jensen Huang and the dark side of the founder myth",
+      "slug": "2026-12-25-jensen-huang-e-o-reverso-do-mito-do-fundador-na-nvidia-ffe6db",
+      "source_name": "The Verge AI",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "tags": [
+        "NVIDIA",
+        "Jensen Huang",
+        "Liderança",
+        "Tecnologia"
+      ],
+      "title": "Jensen Huang e o reverso do mito do fundador na NVIDIA"
+    },
+    {
       "date": "2026-12-25T05:53:35+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
       "excerpt": "O Rabbit R1 recebeu uma atualização profunda com o novo sistema operativo OS3, apelidado de renascimento para o dispositivo. Esta nova versão tenta corrigir as falhas iniciais da tecnologia com um sistema centrado em…",
@@ -1395,6 +1411,11 @@
       "date": "2026-12-08T13:40:37+00:00",
       "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
       "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/"
+    },
+    "ffe6db58d84e6bd3": {
+      "date": "2026-12-25T13:37:31+00:00",
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
     }
   },
   "titles": [
@@ -1463,6 +1484,7 @@
     "d82c89c1c898c666",
     "7b44e493dc02c3d6",
     "7bc556a12eae7aad",
-    "2ef077968210ad18"
+    "2ef077968210ad18",
+    "320c2860dcac8a3f"
   ]
 }
