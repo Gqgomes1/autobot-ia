@@ -1,6 +1,22 @@
 {
-  "last_run_date": "2026-12-25",
+  "last_run_date": "2026-12-26",
   "posts": [
+    {
+      "date": "2026-12-26T05:45:05+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "Esquece as demissões impulsivas por raiva. Os investigadores de inteligência artificial estão agora a abandonar os projetos devido ao receio de que o desenvolvimento ultrapasse as normas de segurança. Descobre como esta…",
+      "orig_title": "2026 was the year AI pace-quitting became a thing",
+      "slug": "2026-12-26-a-desolacao-na-investigacao-de-ia-e-o-debate-sobre-a-seguran-b41328",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "tags": [
+        "Inteligência Artificial",
+        "Segurança",
+        "Regulamentação",
+        "Tecnologia"
+      ],
+      "title": "A desolação na investigação de IA e o debate sobre a segurança"
+    },
     {
       "date": "2026-12-25T22:48:40+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
@@ -1343,6 +1359,11 @@
       "title": "AI agents are asking questions about their consciousness",
       "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/"
     },
+    "b41328d61c54e820": {
+      "date": "2026-12-26T05:45:05+00:00",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+    },
     "bfb1dfb3f52ab1a9": {
       "date": "2026-12-18T05:12:16+00:00",
       "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
@@ -1507,6 +1528,7 @@
     "7bc556a12eae7aad",
     "2ef077968210ad18",
     "320c2860dcac8a3f",
-    "fcbdc5403ef3f45c"
+    "fcbdc5403ef3f45c",
+    "ed3709a9a060286d"
   ]
 }
