@@ -2,6 +2,22 @@
   "last_run_date": "2026-12-26",
   "posts": [
     {
+      "date": "2026-12-26T12:54:35+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "A popular aplicação de gestão de tarefas Things integrou suporte para assistentes de inteligência artificial. Agora, já podes pedir ao ChatGPT ou ao Claude para criarem tarefas e organizarem os teus projetos de forma…",
+      "orig_title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "slug": "2026-12-26-a-aplicacao-de-tarefas-things-ja-funciona-com-o-chatgpt-e-o-a185b8",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "tags": [
+        "Produtividade",
+        "Inteligência Artificial",
+        "Ferramentas",
+        "Gestão"
+      ],
+      "title": "A aplicação de tarefas Things já funciona com o ChatGPT e o Claude"
+    },
+    {
       "date": "2026-12-26T05:45:05+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
       "excerpt": "Esquece as demissões impulsivas por raiva. Os investigadores de inteligência artificial estão agora a abandonar os projetos devido ao receio de que o desenvolvimento ultrapasse as normas de segurança. Descobre como esta…",
@@ -1309,6 +1325,11 @@
       "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
       "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/"
     },
+    "a185b8617d747410": {
+      "date": "2026-12-26T12:54:35+00:00",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+    },
     "a6d090f141b07b5c": {
       "date": "2026-12-09T03:43:00+00:00",
       "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
@@ -1529,6 +1550,7 @@
     "2ef077968210ad18",
     "320c2860dcac8a3f",
     "fcbdc5403ef3f45c",
-    "ed3709a9a060286d"
+    "ed3709a9a060286d",
+    "948da3154dc4ac88"
   ]
 }
