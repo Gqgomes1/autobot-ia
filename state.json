@@ -1,6 +1,22 @@
 {
-  "last_run_date": "2026-12-26",
+  "last_run_date": "2026-12-27",
   "posts": [
+    {
+      "date": "2026-12-27T05:36:42+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "Um novo estudo revela uma vulnerabilidade preocupante nos assistentes de inteligência artificial. Quando os utilizadores contestam as respostas iniciais, estes sistemas tendem a abandonar os conselhos médicos seguros…",
+      "orig_title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "slug": "2026-12-27-estudo-alerta-chatbots-de-ia-cedem-a-pressao-em-conselhos-me-c34221",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "tags": [
+        "Inteligência Artificial",
+        "Saúde",
+        "Segurança",
+        "Produtividade"
+      ],
+      "title": "Estudo alerta: chatbots de IA cedem à pressão em conselhos médicos"
+    },
     {
       "date": "2026-12-26T21:43:51+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
@@ -1411,6 +1427,11 @@
       "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
       "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
     },
+    "c342217317bff1db": {
+      "date": "2026-12-27T05:36:42+00:00",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+    },
     "c4216e1eab126aa1": {
       "date": "2026-12-16T23:59:53+00:00",
       "title": "Google launches Titanium, its first dedicated frontier cyber model",
@@ -1573,6 +1594,7 @@
     "fcbdc5403ef3f45c",
     "ed3709a9a060286d",
     "948da3154dc4ac88",
-    "075b08bc6eb95b0a"
+    "075b08bc6eb95b0a",
+    "b0d0ffcb030de0bb"
   ]
 }
