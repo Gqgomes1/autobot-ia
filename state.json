@@ -2,6 +2,22 @@
   "last_run_date": "2026-12-27",
   "posts": [
     {
+      "date": "2026-12-27T13:04:53+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "Descobre o ranking atualizado das melhores ferramentas de IA para revisão de código de 2026, avaliadas de forma independente com base em testes práticos. Vê qual a solução mais equilibrada para as tuas equipas de…",
+      "orig_title": "Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more",
+      "slug": "2026-12-27-as-melhores-ferramentas-de-ia-para-revisao-de-codigo-em-2026-157752",
+      "source_name": "MarkTechPost",
+      "source_url": "https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools/",
+      "tags": [
+        "Inteligência Artificial",
+        "Desenvolvimento",
+        "Produtividade",
+        "Ferramentas"
+      ],
+      "title": "As Melhores Ferramentas de IA para Revisão de Código em 2026"
+    },
+    {
       "date": "2026-12-27T05:36:42+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
       "excerpt": "Um novo estudo revela uma vulnerabilidade preocupante nos assistentes de inteligência artificial. Quando os utilizadores contestam as respostas iniciais, estes sistemas tendem a abandonar os conselhos médicos seguros…",
@@ -1182,6 +1198,11 @@
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
       "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
     },
+    "15775254a8748ca2": {
+      "date": "2026-12-27T13:04:53+00:00",
+      "title": "Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more",
+      "url": "https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools/"
+    },
     "19160af9e800082f": {
       "date": "2026-12-14T01:34:12+00:00",
       "title": "In 2027, Apple could launch smart glasses and so many iPhones",
@@ -1595,6 +1616,7 @@
     "ed3709a9a060286d",
     "948da3154dc4ac88",
     "075b08bc6eb95b0a",
-    "b0d0ffcb030de0bb"
+    "b0d0ffcb030de0bb",
+    "40505c0b5f6d87ca"
   ]
 }
