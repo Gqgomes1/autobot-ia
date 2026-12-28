@@ -2,6 +2,22 @@
   "last_run_date": "2026-12-28",
   "posts": [
     {
+      "date": "2026-12-28T16:30:42+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "Queres cumprir as tuas metas no próximo ano? Descobre como ferramentas como o modo de IA, o Search Live, a Inteligência Pessoal e o Google Flights podem apoiar a tua produtividade e organização diária ao longo de 2027.",
+      "orig_title": "6 ways to stick to your 2027 resolutions with Search",
+      "slug": "2026-12-28-como-cumprir-os-objetivos-para-2027-com-a-ajuda-da-ia-2962f1",
+      "source_name": "Google AI Blog",
+      "source_url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "tags": [
+        "Inteligência Artificial",
+        "Produtividade",
+        "Ferramentas",
+        "Organização"
+      ],
+      "title": "Como cumprir os objetivos para 2027 com a ajuda da IA"
+    },
+    {
       "date": "2026-12-28T06:13:36+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
       "excerpt": "Donald Trump avisou os congressistas republicanos que as restrições à exportação de semicondutores podem desencadear consequências graves. Segundo a mensagem divulgada, estas medidas regulatórias correm o risco de…",
@@ -1256,6 +1272,11 @@
       "title": "AI is getting smarter — and better at hiding what it’s up to",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research"
     },
+    "2962f1a0774c099d": {
+      "date": "2026-12-28T16:30:42+00:00",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
+    },
     "2d5f451276cd678e": {
       "date": "2026-12-06T19:36:10+00:00",
       "title": "Apple could build an App Store for AI agents",
@@ -1662,6 +1683,7 @@
     "b0d0ffcb030de0bb",
     "40505c0b5f6d87ca",
     "95297bfb9536e7da",
-    "8509c75ee49e704a"
+    "8509c75ee49e704a",
+    "10779a544b4b07c4"
   ]
 }
