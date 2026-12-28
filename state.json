@@ -1,6 +1,22 @@
 {
-  "last_run_date": "2026-12-27",
+  "last_run_date": "2026-12-28",
   "posts": [
+    {
+      "date": "2026-12-28T06:13:36+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "Donald Trump avisou os congressistas republicanos que as restrições à exportação de semicondutores podem desencadear consequências graves. Segundo a mensagem divulgada, estas medidas regulatórias correm o risco de…",
+      "orig_title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "slug": "2026-12-28-trump-alerta-republicanos-sobre-impacto-de-novas-regras-de-s-7f5263",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "tags": [
+        "Semicondutores",
+        "Geopolítica",
+        "Tecnologia",
+        "Mercado"
+      ],
+      "title": "Trump alerta republicanos sobre impacto de novas regras de semicondutores"
+    },
     {
       "date": "2026-12-27T22:10:20+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
@@ -1355,6 +1371,11 @@
       "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
       "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"
     },
+    "7f526381658765fe": {
+      "date": "2026-12-28T06:13:36+00:00",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+    },
     "833f21d04afa9e5b": {
       "date": "2026-12-08T01:55:13+00:00",
       "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
@@ -1640,6 +1661,7 @@
     "075b08bc6eb95b0a",
     "b0d0ffcb030de0bb",
     "40505c0b5f6d87ca",
-    "95297bfb9536e7da"
+    "95297bfb9536e7da",
+    "8509c75ee49e704a"
   ]
 }
