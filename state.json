@@ -2,6 +2,23 @@
   "last_run_date": "2026-12-29",
   "posts": [
     {
+      "date": "2026-12-29T14:55:48+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "Sabias que a PlayStation atualizou a sua política de privacidade para utilizar dados pessoais no treino de modelos de IA? Esta alteração entrou em vigor em setembro, mas os titulares das contas só foram alertados…",
+      "orig_title": "PlayStation has been training AI on your personal data for months",
+      "slug": "2026-12-29-playstation-utilizou-dados-pessoais-para-treinar-ia-durante-410813",
+      "source_name": "The Verge AI",
+      "source_url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "tags": [
+        "Inteligência Artificial",
+        "Privacidade",
+        "PlayStation",
+        "Dados Pessoais",
+        "Tecnologia"
+      ],
+      "title": "PlayStation utilizou dados pessoais para treinar IA durante meses"
+    },
+    {
       "date": "2026-12-29T01:48:49+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
       "excerpt": "A Inteligência Artificial não provocou uma crise no emprego, mas está a transformar o mercado. Descobre como a pressão sobre os programadores juniores e a necessidade de reforçar a cibersegurança vão moldar o trabalho…",
@@ -1318,6 +1335,11 @@
       "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on"
     },
+    "410813efb31a7a33": {
+      "date": "2026-12-29T14:55:48+00:00",
+      "title": "PlayStation has been training AI on your personal data for months",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+    },
     "48f4bde22a126992": {
       "date": "2026-12-04T13:26:31+00:00",
       "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
@@ -1706,6 +1728,7 @@
     "95297bfb9536e7da",
     "8509c75ee49e704a",
     "10779a544b4b07c4",
-    "376981b93fa04077"
+    "376981b93fa04077",
+    "bab68214f2cdae1f"
   ]
 }
