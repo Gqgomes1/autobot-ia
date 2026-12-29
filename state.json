@@ -2,6 +2,22 @@
   "last_run_date": "2026-12-29",
   "posts": [
     {
+      "date": "2026-12-29T23:30:20+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "Descobre quais foram as investigações mais importantes que marcaram o setor tecnológico e a Inteligência Artificial ao longo de 2026. Reunimos os melhores artigos e furos de reportagem publicados pela TechCrunch para…",
+      "orig_title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "slug": "2026-12-29-os-melhores-furos-de-reportagem-sobre-inteligencia-artificia-38c697",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "tags": [
+        "Inteligência Artificial",
+        "Tecnologia",
+        "Inovação",
+        "Produtividade"
+      ],
+      "title": "Os melhores furos de reportagem sobre Inteligência Artificial em 2026"
+    },
+    {
       "date": "2026-12-29T14:55:48+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
       "excerpt": "Sabias que a PlayStation atualizou a sua política de privacidade para utilizar dados pessoais no treino de modelos de IA? Esta alteração entrou em vigor em setembro, mas os titulares das contas só foram alertados…",
@@ -1325,6 +1341,11 @@
       "title": "Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To",
       "url": "https://www.marktechpost.com/2026/12/18/leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to/"
     },
+    "38c697830291ac26": {
+      "date": "2026-12-29T23:30:20+00:00",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/"
+    },
     "3a72219d3dbc15ac": {
       "date": "2026-12-25T05:53:35+00:00",
       "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
@@ -1729,6 +1750,7 @@
     "8509c75ee49e704a",
     "10779a544b4b07c4",
     "376981b93fa04077",
-    "bab68214f2cdae1f"
+    "bab68214f2cdae1f",
+    "7259d82d2d4a4662"
   ]
 }
