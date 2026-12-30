@@ -1,6 +1,22 @@
 {
-  "last_run_date": "2026-12-29",
+  "last_run_date": "2026-12-30",
   "posts": [
+    {
+      "date": "2026-12-30T06:10:18+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "A Meta tem promovido uma imagem muito otimista sobre o estado da inteligência artificial, mas documentos internos revelam um cenário diferente. Descobre o que os responsáveis dizem em privado sobre os bastidores da…",
+      "orig_title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "slug": "2026-12-30-a-desfasagem-entre-o-discurso-publico-e-privado-da-meta-na-i-307960",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "tags": [
+        "Inteligência Artificial",
+        "Meta",
+        "Produtividade",
+        "Tecnologia"
+      ],
+      "title": "A desfasagem entre o discurso público e privado da Meta na IA"
+    },
     {
       "date": "2026-12-29T23:30:20+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
@@ -1331,6 +1347,11 @@
       "title": "Apple could build an App Store for AI agents",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
     },
+    "307960b2b7004a75": {
+      "date": "2026-12-30T06:10:18+00:00",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+    },
     "34700f698502ae96": {
       "date": "2026-12-24T13:44:12+00:00",
       "title": "The night sky is not your server farm",
@@ -1751,6 +1772,7 @@
     "10779a544b4b07c4",
     "376981b93fa04077",
     "bab68214f2cdae1f",
-    "7259d82d2d4a4662"
+    "7259d82d2d4a4662",
+    "cf5b595c0b758be0"
   ]
 }
