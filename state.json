@@ -2,6 +2,22 @@
   "last_run_date": "2026-12-30",
   "posts": [
     {
+      "date": "2026-12-30T23:34:42+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "Cansado de ver as sugestões automáticas da Google para escrever com inteligência artificial no teu editor de texto? Descobre o procedimento simples para desativar estas janelas flutuantes e recuperar um espaço de…",
+      "orig_title": "How to get the AI pop-ups in your Google Docs to go away",
+      "slug": "2026-12-30-como-remover-as-janelas-flutuantes-de-ia-no-google-docs-fd4f1e",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "tags": [
+        "Google Docs",
+        "Produtividade",
+        "Inteligência Artificial",
+        "Dicas"
+      ],
+      "title": "Como remover as janelas flutuantes de IA no Google Docs"
+    },
+    {
       "date": "2026-12-30T14:11:35+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
       "excerpt": "As empresas que compram chips da Nvidia e alugam capacidade de computação preparam-se para um ano difícil em 2027. Descobre como o forte apoio financeiro da fabricante de semicondutores moldou este setor e o que poderá…",
@@ -1708,6 +1724,11 @@
       "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
       "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/"
     },
+    "fd4f1e2541cf0cd0": {
+      "date": "2026-12-30T23:34:42+00:00",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/"
+    },
     "ffe6db58d84e6bd3": {
       "date": "2026-12-25T13:37:31+00:00",
       "title": "Jensen Huang and the dark side of the founder myth",
@@ -1795,6 +1816,7 @@
     "bab68214f2cdae1f",
     "7259d82d2d4a4662",
     "cf5b595c0b758be0",
-    "08406e0f7131d6bb"
+    "08406e0f7131d6bb",
+    "5fcf5bfe73e7f6e3"
   ]
 }
