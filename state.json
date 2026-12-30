@@ -2,6 +2,22 @@
   "last_run_date": "2026-12-30",
   "posts": [
     {
+      "date": "2026-12-30T14:11:35+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "As empresas que compram chips da Nvidia e alugam capacidade de computação preparam-se para um ano difícil em 2027. Descobre como o forte apoio financeiro da fabricante de semicondutores moldou este setor e o que poderá…",
+      "orig_title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "slug": "2026-12-30-nvidia-e-as-nuvens-de-ia-um-ano-de-incerteza-em-2027-d59403",
+      "source_name": "The Verge AI",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "tags": [
+        "Nvidia",
+        "Cloud",
+        "Infraestrutura",
+        "Mercado"
+      ],
+      "title": "Nvidia e as nuvens de IA: um ano de incerteza em 2027"
+    },
+    {
       "date": "2026-12-30T06:10:18+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
       "excerpt": "A Meta tem promovido uma imagem muito otimista sobre o estado da inteligência artificial, mas documentos internos revelam um cenário diferente. Descobre o que os responsáveis dizem em privado sobre os bastidores da…",
@@ -1637,6 +1653,11 @@
       "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
       "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/"
     },
+    "d59403fd4f355a26": {
+      "date": "2026-12-30T14:11:35+00:00",
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+    },
     "d60c96e50bc49186": {
       "date": "2026-12-05T00:54:58+00:00",
       "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
@@ -1773,6 +1794,7 @@
     "376981b93fa04077",
     "bab68214f2cdae1f",
     "7259d82d2d4a4662",
-    "cf5b595c0b758be0"
+    "cf5b595c0b758be0",
+    "08406e0f7131d6bb"
   ]
 }
