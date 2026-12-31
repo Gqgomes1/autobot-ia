@@ -1,6 +1,22 @@
 {
-  "last_run_date": "2026-12-30",
+  "last_run_date": "2026-12-31",
   "posts": [
+    {
+      "date": "2026-12-31T06:08:59+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "Sabias que a escolha da ferramenta de suporte para os teus modelos de IA pode alterar drasticamente o custo final? Uma nova avaliação comparou 15 opções a correr com os mesmos modelos em dezenas de tarefas. Descobre…",
+      "orig_title": "15 Best Agent Harnesses Compared: Same Model, Different Bill",
+      "slug": "2026-12-31-comparacao-de-15-ferramentas-de-ia-mesmo-modelo-faturas-dife-49d5ce",
+      "source_name": "MarkTechPost",
+      "source_url": "https://www.marktechpost.com/2026/12/30/best-agent-harnesses-compared/",
+      "tags": [
+        "Inteligência Artificial",
+        "Produtividade",
+        "Desenvolvimento",
+        "Ferramentas"
+      ],
+      "title": "Comparação de 15 ferramentas de IA: mesmo modelo, faturas diferentes"
+    },
     {
       "date": "2026-12-30T23:34:42+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
@@ -1429,6 +1445,11 @@
       "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
       "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
     },
+    "49d5ceb449482f1a": {
+      "date": "2026-12-31T06:08:59+00:00",
+      "title": "15 Best Agent Harnesses Compared: Same Model, Different Bill",
+      "url": "https://www.marktechpost.com/2026/12/30/best-agent-harnesses-compared/"
+    },
     "4a2e47593504bf01": {
       "date": "2026-12-06T20:25:25+00:00",
       "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
@@ -1817,6 +1838,7 @@
     "7259d82d2d4a4662",
     "cf5b595c0b758be0",
     "08406e0f7131d6bb",
-    "5fcf5bfe73e7f6e3"
+    "5fcf5bfe73e7f6e3",
+    "343b0b01fe4e315d"
   ]
 }
