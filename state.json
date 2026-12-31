@@ -2,6 +2,22 @@
   "last_run_date": "2026-12-31",
   "posts": [
     {
+      "date": "2026-12-31T14:24:13+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "A expansão das infraestruturas de inteligência artificial está a gerar novos desafios energéticos e locais. Descobre como um projeto maciço da Meta na Luisiana previa consumir mais eletricidade do que a cidade de Nova…",
+      "orig_title": "2026’s biggest power play",
+      "slug": "2026-12-31-o-impacto-energetico-dos-centros-de-dados-de-ia-f1ae40",
+      "source_name": "The Verge AI",
+      "source_url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "tags": [
+        "Inteligência Artificial",
+        "Meta",
+        "Infraestruturas",
+        "Tecnologia"
+      ],
+      "title": "O impacto energético dos centros de dados de IA"
+    },
+    {
       "date": "2026-12-31T06:08:59+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
       "excerpt": "Sabias que a escolha da ferramenta de suporte para os teus modelos de IA pode alterar drasticamente o custo final? Uma nova avaliação comparou 15 opções a correr com os mesmos modelos em dezenas de tarefas. Descobre…",
@@ -1730,6 +1746,11 @@
       "title": "Why tech made us feel insane this year",
       "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/"
     },
+    "f1ae40b8f953705d": {
+      "date": "2026-12-31T14:24:13+00:00",
+      "title": "2026’s biggest power play",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
+    },
     "f2fe3f5e68f9af74": {
       "date": "2026-12-11T09:11:32+00:00",
       "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
@@ -1839,6 +1860,7 @@
     "cf5b595c0b758be0",
     "08406e0f7131d6bb",
     "5fcf5bfe73e7f6e3",
-    "343b0b01fe4e315d"
+    "343b0b01fe4e315d",
+    "6506143902208c91"
   ]
 }
