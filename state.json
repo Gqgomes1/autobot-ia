@@ -1,6 +1,22 @@
 {
-  "last_run_date": "2026-12-31",
+  "last_run_date": "2027-01-01",
   "posts": [
+    {
+      "date": "2027-01-01T06:43:48+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "Nem tudo o que a inteligência artificial promete chega a bom porto. Descobre quais foram os projetos de destaque e as startups que encerraram ou ficaram muito abaixo das expectativas do mercado tecnológico.",
+      "orig_title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "slug": "2027-01-01-o-cemiterio-da-inteligencia-artificial-projetos-que-falharam-34c9f6",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "tags": [
+        "Inteligência Artificial",
+        "Startups",
+        "Tecnologia",
+        "Inovação"
+      ],
+      "title": "O cemitério da inteligência artificial: projetos que falharam"
+    },
     {
       "date": "2026-12-31T23:30:09+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
@@ -1442,6 +1458,11 @@
       "title": "The night sky is not your server farm",
       "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky"
     },
+    "34c9f6034f0eee03": {
+      "date": "2027-01-01T06:43:48+00:00",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+    },
     "3807955d3ae2d522": {
       "date": "2026-12-18T12:35:17+00:00",
       "title": "Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To",
@@ -1883,6 +1904,7 @@
     "5fcf5bfe73e7f6e3",
     "343b0b01fe4e315d",
     "6506143902208c91",
-    "13c371fd565200fa"
+    "13c371fd565200fa",
+    "8316e142267b1aef"
   ]
 }
