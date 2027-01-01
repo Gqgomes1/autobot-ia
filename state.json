@@ -2,6 +2,22 @@
   "last_run_date": "2027-01-01",
   "posts": [
     {
+      "date": "2027-01-01T19:47:17+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "Cansado do que aparece no teu feed mas ainda não queres abandonar as redes sociais? Descobre passos simples para recuperar o controlo e fazer com que estas plataformas funcionem a teu favor. Lê o artigo completo para…",
+      "orig_title": "How to regain control of your feed if you’re sticking with social media",
+      "slug": "2027-01-01-como-retomar-o-controlo-do-teu-feed-nas-redes-sociais-ab2c18",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "tags": [
+        "Redes Sociais",
+        "Produtividade",
+        "Bem-estar Digital",
+        "Ferramentas IA"
+      ],
+      "title": "Como retomar o controlo do teu feed nas redes sociais"
+    },
+    {
       "date": "2027-01-01T06:43:48+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
       "excerpt": "Nem tudo o que a inteligência artificial promete chega a bom porto. Descobre quais foram os projetos de destaque e as startups que encerraram ou ficaram muito abaixo das expectativas do mercado tecnológico.",
@@ -1673,6 +1689,11 @@
       "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
       "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
     },
+    "ab2c18cb3db2a7db": {
+      "date": "2027-01-01T19:47:17+00:00",
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/"
+    },
     "ada9c56cad5a09a2": {
       "date": "2026-12-07T07:35:17+00:00",
       "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
@@ -1905,6 +1926,7 @@
     "343b0b01fe4e315d",
     "6506143902208c91",
     "13c371fd565200fa",
-    "8316e142267b1aef"
+    "8316e142267b1aef",
+    "5968e404079ae8c4"
   ]
 }
