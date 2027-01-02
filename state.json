@@ -1,6 +1,22 @@
 {
-  "last_run_date": "2027-01-01",
+  "last_run_date": "2027-01-02",
   "posts": [
+    {
+      "date": "2027-01-02T05:59:13+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "A popular marca de gravadores de voz com inteligência artificial, Plaud, confirmou uma violação de segurança. Um pirata informático conseguiu aceder a dados confidenciais de utilizadores, incluindo gravações…",
+      "orig_title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "slug": "2027-01-02-plaud-sofre-violacao-de-dados-e-gravacoes-privadas-em-risco-866a93",
+      "source_name": "The Verge AI",
+      "source_url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "tags": [
+        "Segurança",
+        "Inteligência Artificial",
+        "Privacidade",
+        "Plaud"
+      ],
+      "title": "Plaud sofre violação de dados e gravações privadas em risco"
+    },
     {
       "date": "2027-01-01T19:47:17+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
@@ -1619,6 +1635,11 @@
       "title": "Best Inference Platforms for Kimi K3.1 Pro and DeepSeek V4.1 Flash (December 2026)",
       "url": "https://www.marktechpost.com/2026/12/14/best-inference-platforms-kimi-k3-1-pro-deepseek-v4-1-flash/"
     },
+    "866a936d2cbc0478": {
+      "date": "2027-01-02T05:59:13+00:00",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+    },
     "8eb530568dbecf8e": {
       "date": "2026-12-20T12:03:28+00:00",
       "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
@@ -1927,6 +1948,7 @@
     "6506143902208c91",
     "13c371fd565200fa",
     "8316e142267b1aef",
-    "5968e404079ae8c4"
+    "5968e404079ae8c4",
+    "512efc42ce5ce373"
   ]
 }
