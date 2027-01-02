@@ -2,6 +2,22 @@
   "last_run_date": "2027-01-02",
   "posts": [
     {
+      "date": "2027-01-02T13:33:58+00:00",
+      "engine": "Google Gemini (gemini-3.5-flash-lite)",
+      "excerpt": "A Anthropic admitiu que enviou títulos de conversas do Claude e dados de localização para uma plataforma de prevenção de fraude durante mais de dois anos. Descobre o que aconteceu e como a empresa justifica esta…",
+      "orig_title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "slug": "2027-01-02-anthropic-admite-envio-de-dados-de-conversas-e-localizacao-p-84992e",
+      "source_name": "The Verge AI",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "tags": [
+        "Inteligência Artificial",
+        "Privacidade",
+        "Segurança",
+        "Anthropic"
+      ],
+      "title": "Anthropic admite envio de dados de conversas e localização por engano"
+    },
+    {
       "date": "2027-01-02T05:59:13+00:00",
       "engine": "Google Gemini (gemini-3.5-flash-lite)",
       "excerpt": "A popular marca de gravadores de voz com inteligência artificial, Plaud, confirmou uma violação de segurança. Um pirata informático conseguiu aceder a dados confidenciais de utilizadores, incluindo gravações…",
@@ -1635,6 +1651,11 @@
       "title": "Best Inference Platforms for Kimi K3.1 Pro and DeepSeek V4.1 Flash (December 2026)",
       "url": "https://www.marktechpost.com/2026/12/14/best-inference-platforms-kimi-k3-1-pro-deepseek-v4-1-flash/"
     },
+    "84992e71ae9fb144": {
+      "date": "2027-01-02T13:33:58+00:00",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+    },
     "866a936d2cbc0478": {
       "date": "2027-01-02T05:59:13+00:00",
       "title": "Plaud says a hacker may have accessed your private recordings and conversations",
@@ -1949,6 +1970,7 @@
     "13c371fd565200fa",
     "8316e142267b1aef",
     "5968e404079ae8c4",
-    "512efc42ce5ce373"
+    "512efc42ce5ce373",
+    "bc31167fb995501d"
   ]
 }
